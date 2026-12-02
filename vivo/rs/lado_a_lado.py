@@ -38,16 +38,26 @@ def main() -> int:
     b = json.loads((RAIZ / "vivo/gemeo/saida/copia_rs.json").read_text())
     mud_py = [m for m in py.est["mudancas"] if m.get("de") is not None]
     at_py = [m["atraso_ms"] for m in mud_py if "atraso_ms" in m]
+    mud_rs = [m for m in b.get("mudancas", []) if m.get("de") is not None] if "mudancas" in b else None
+    if mud_rs is None:
+        try:
+            mud_rs = [m for m in json.loads((RAIZ / "vivo/dados/copia_rs_estado.json").read_text()).get("mudancas", []) if m.get("de") is not None]
+        except Exception:  # noqa: BLE001
+            mud_rs = []
+    curta = lambda m: {"w": m["w"][:8], "moeda": m["moeda"], "de": m["de"], "para": m["para"], "t": m["t"],
+                       **({"fonte": m["fonte"]} if "fonte" in m else {}), **({"atraso_ms": m["atraso_ms"]} if m.get("atraso_ms") is not None else {})}
     res = {
         "minutos": minutos, "quando": int(time.time() * 1000),
         "python": {"mudancas": len(mud_py), "atraso_deteccao_ms": statistics.median(at_py) if at_py else None,
-                   "medidas": len(at_py), "volta_s": a["maquina"].get("volta_s"),
+                   "medidas": len(at_py), "volta_s": a["maquina"].get("volta_s"), "falhas": len(py.falhas),
+                   "carteiras": len(py.carteiras()), "lista": [curta(m) for m in mud_py][-40:],
                    "retorno": {k: v["retorno"] for k, v in a["variantes"].items()},
                    "ordens": {k: v["ordens"] for k, v in a["variantes"].items()}},
         "rust": {"mudancas": b["maquina"]["mudancas"], "pelo_websocket": b["maquina"]["pelo_websocket"],
                  "pela_varredura": b["maquina"]["pela_varredura"], "atraso_deteccao_ms": (b["maquina"]["atraso_deteccao_ms"] or {}).get("mediana"),
                  "medidas": (b["maquina"]["atraso_deteccao_ms"] or {}).get("medidas"), "negocios_vistos": b["maquina"]["negocios_vistos"],
                  "moedas": b["maquina"]["moedas_assinadas"], "reconexoes": b["maquina"]["reconexoes"],
+                 "falhas": b["maquina"].get("falhas_1h"), "carteiras": b["maquina"].get("carteiras_olhadas"), "lista": [curta(m) for m in mud_rs][-40:],
                  "retorno": {k: v["retorno"] for k, v in b["variantes"].items()},
                  "ordens": {k: v["ordens"] for k, v in b["variantes"].items()}},
         "semente": {"python": (a.get("semente") or {}).get("retorno"), "rust": (b.get("semente") or {}).get("retorno")},

@@ -80,6 +80,7 @@ diagnostico() {
     echo; free -m; echo; df -h / | tail -1
     echo; echo "motor: $(systemctl is-active radar-vivo.service) desde $(systemctl show -p ActiveEnterTimestamp --value radar-vivo.service)"
     echo "reinícios do motor: $(systemctl show -p NRestarts --value radar-vivo.service)"
+    echo "copia-rs (Rust): $(systemctl is-active radar-rs.service 2>/dev/null) · versão $(cut -c1-7 "$ESTADO/copia-rs-versao.txt" 2>/dev/null) · reinícios $(systemctl show -p NRestarts --value radar-rs.service 2>/dev/null)"
     echo; echo "== memória e travamentos (kernel, últimas 24 h) =="
     journalctl -k --since -24h --no-pager 2>/dev/null | grep -iE "out of memory|oom|killed process|hung task|blocked for" | tail -20
     echo; echo "== motor (últimas linhas) =="
@@ -127,6 +128,52 @@ reclonar() {
   echo "cópia nova no lugar; a antiga ficou em $DIR.anterior"
   return 0
 }
+
+# 2/12/2026: o copy trading ao vivo em Rust (vivo/rs, lado a lado com o vivo/copia.py, pedido do João). O binário
+# é compilado e conferido no GitHub (fluxo "Copy em Rust") e fica na Release "copia-rs"; a máquina não compila nada
+# (a VPS tem pouca memória). Quando a versão publicada muda, baixa, confere o sha256, troca e reinicia o radar-rs.
+# Simulação: sem dinheiro e sem chave. Ele grava vivo/gemeo/saida/copia_rs.json (publicado junto com o resto).
+copia_rs() {
+  [ -n "${RADAR_SEM_RS:-}" ] && return 0
+  local BIN=/opt/radar-bin URL="https://github.com/$REPO/releases/download/copia-rs" tmp
+  mkdir -p "$BIN"
+  tmp=$(mktemp -d) || return 0
+  if timeout 40 curl -fsSL -o "$tmp/versao" "$URL/copia-rs-versao.txt" && [ -s "$tmp/versao" ] \
+     && ! cmp -s "$tmp/versao" "$ESTADO/copia-rs-versao.txt"; then
+    if timeout 120 curl -fsSL -o "$tmp/copia-rs-linux-x86_64" "$URL/copia-rs-linux-x86_64" \
+       && timeout 40 curl -fsSL -o "$tmp/sha" "$URL/copia-rs-linux-x86_64.sha256" \
+       && (cd "$tmp" && sha256sum -c sha >/dev/null 2>&1); then
+      install -m 755 "$tmp/copia-rs-linux-x86_64" "$BIN/copia-rs.novo" && mv "$BIN/copia-rs.novo" "$BIN/copia-rs"
+      cp "$tmp/versao" "$ESTADO/copia-rs-versao.txt"
+      echo "copia-rs novo: $(cat "$tmp/versao")"
+      $SC restart radar-rs.service 2>/dev/null
+    else
+      echo "copia-rs: não consegui baixar ou o sha256 não bateu (fica o anterior)"
+    fi
+  fi
+  rm -rf "$tmp"
+  local unit="[Unit]
+Description=Copy trading ao vivo em Rust (simulação)
+After=network-online.target radar-vivo.service
+[Service]
+User=radar
+WorkingDirectory=$DIR
+Environment=RS_PESO_TETO=250
+ExecStart=$BIN/copia-rs --raiz $DIR
+Restart=always
+RestartSec=10
+MemoryMax=300M
+[Install]
+WantedBy=multi-user.target"
+  if [ -x "$BIN/copia-rs" ] && [ "$(cat /etc/systemd/system/radar-rs.service 2>/dev/null)" != "$unit" ]; then
+    echo "$unit" > /etc/systemd/system/radar-rs.service
+    $SC daemon-reload; $SC enable -q radar-rs.service; $SC restart radar-rs.service
+    echo "serviço radar-rs (re)criado"
+  fi
+  [ -x "$BIN/copia-rs" ] && ! $SC is-active -q radar-rs.service && $SC start radar-rs.service 2>/dev/null
+  return 0
+}
+copia_rs
 
 min=$((10#$(date +%M)))
 if [ "${PUBLICAR:-0}" = "1" ] || [ "$min" -lt 5 ] || [ "$(cut -d. -f1 /proc/uptime)" -lt 900 ]; then

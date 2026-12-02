@@ -1,0 +1,69 @@
+name: Copy em Rust
+
+# O copy trading ao vivo em Rust (vivo/rs, 2/12/2026, pedido do João). Simulação: sem dinheiro e sem chave.
+# - A cada mudança em vivo/rs (ou nas regras do laboratório): compila e confere que o Rust faz exatamente as mesmas
+#   contas do Python (vivo/rs/conferir.py, 20 mil cenários). Na main, publica o binário na Release "copia-rs", de onde a
+#   máquina 24 h baixa (vivo/atualizar.sh).
+# - "Lado a lado" (manual): roda o gêmeo em Python e o Rust juntos por N minutos contra a Hyperliquid de verdade e
+#   compara o atraso de detecção e o resultado (vivo/gemeo/saida/rust_x_python.json).
+on:
+  push:
+    branches: [main]
+    paths: ["vivo/rs/**", "lab/copia.py", "vivo/copia.py", ".github/workflows/copia-rust.yml"]
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos do teste lado a lado (0 = só compilar e conferir)"
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: copia-rust
+  cancel-in-progress: false
+
+jobs:
+  rust:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependências do Python
+        run: pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            vivo/rs/target
+          key: copia-rs-${{ hashFiles('vivo/rs/Cargo.toml', 'vivo/rs/Cargo.lock') }}
+      - name: Compilar
+        working-directory: vivo/rs
+        run: cargo build --release --locked 2>&1 | tail -3 && ls -la target/release/copia-rs
+      - name: Conferir com o Python (mesmas contas)
+        run: python3 vivo/rs/conferir.py vivo/rs/target/release/copia-rs 20000
+      - name: Publicar o binário para a máquina
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp vivo/rs/target/release/copia-rs copia-rs-linux-x86_64
+          sha256sum copia-rs-linux-x86_64 > copia-rs-linux-x86_64.sha256
+          echo "${{ github.sha }}" > copia-rs-versao.txt
+          gh release view copia-rs >/dev/null 2>&1 || gh release create copia-rs --title "copia-rs (copy em Rust)" --notes "Binário do vivo/rs para a máquina 24 h. Simulação: sem dinheiro e sem chave."
+          gh release upload copia-rs copia-rs-linux-x86_64 copia-rs-linux-x86_64.sha256 copia-rs-versao.txt --clobber
+      - name: Lado a lado com o Python
+        if: github.event_name == 'workflow_dispatch' && inputs.minutos != '0'
+        run: python3 vivo/rs/lado_a_lado.py "${{ inputs.minutos }}" vivo/rs/target/release/copia-rs
+      - name: Guardar o resultado
+        if: github.event_name == 'workflow_dispatch' && inputs.minutos != '0'
+        run: |
+          git add vivo/gemeo/saida/rust_x_python.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Copy em Rust: teste lado a lado com o Python"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*3)); done
+          exit 1

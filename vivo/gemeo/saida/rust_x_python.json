@@ -1,0 +1,339 @@
+{
+ "testes": [
+  {
+   "minutos": 20,
+   "quando": 1796213374238,
+   "python": {
+    "mudancas": 11,
+    "atraso_deteccao_ms": null,
+    "medidas": 0,
+    "volta_s": 3.0,
+    "falhas": 0,
+    "carteiras": 14,
+    "lista": [
+     {
+      "w": "0x3e7c16",
+      "moeda": "S",
+      "de": 0.0,
+      "para": 115634.0,
+      "t": 1796212884135
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "S",
+      "de": 115634.0,
+      "para": 0.0,
+      "t": 1796212891173
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 8624661.0,
+      "para": 6468497.0,
+      "t": 1796212908922
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 6468497.0,
+      "para": 4851374.0,
+      "t": 1796212916061
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 4851374.0,
+      "para": 2425688.0,
+      "t": 1796212923183
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 2425688.0,
+      "para": 0.0,
+      "t": 1796213133424
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "ZEC",
+      "de": 149.13,
+      "para": 278.32,
+      "t": 1796213161044
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": 0.0,
+      "para": -9998.3,
+      "t": 1796213195721
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": -9998.3,
+      "para": 0.0,
+      "t": 1796213199460
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "GRAM",
+      "de": 0.0,
+      "para": -278.0,
+      "t": 1796213250958
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "GRAM",
+      "de": -278.0,
+      "para": 0.0,
+      "t": 1796213254602
+     }
+    ],
+    "retorno": {
+     "seletiva": -0.04957,
+     "rapida": -0.05197,
+     "agressiva": -0.07151,
+     "habilidade": 0.05274,
+     "longas": -0.03205,
+     "todas": -0.19307
+    },
+    "ordens": {
+     "seletiva": 2426,
+     "rapida": 2299,
+     "agressiva": 2143,
+     "habilidade": 1860,
+     "longas": 890,
+     "todas": 3443
+    }
+   },
+   "rust": {
+    "mudancas": 26,
+    "pelo_websocket": 20,
+    "pela_varredura": 0,
+    "atraso_deteccao_ms": 826.0,
+    "medidas": 20,
+    "negocios_vistos": 47991,
+    "moedas": 179,
+    "reconexoes": 0,
+    "falhas": 0,
+    "carteiras": 14,
+    "lista": [
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": 0.0,
+      "para": 247934.0,
+      "t": 1796212330608,
+      "fonte": "websocket",
+      "atraso_ms": 773
+     },
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": 247934.0,
+      "para": 0.0,
+      "t": 1796212331407,
+      "fonte": "websocket",
+      "atraso_ms": 759
+     },
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": 0.0,
+      "para": -67114.0,
+      "t": 1796212337406,
+      "fonte": "websocket",
+      "atraso_ms": 814
+     },
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": -67114.0,
+      "para": 0.0,
+      "t": 1796212338151,
+      "fonte": "websocket",
+      "atraso_ms": 954
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": 0.0,
+      "para": 15930.0,
+      "t": 1796212853904,
+      "fonte": "websocket",
+      "atraso_ms": 768
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": 15930.0,
+      "para": 0.0,
+      "t": 1796212855205,
+      "fonte": "websocket",
+      "atraso_ms": 1063
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "S",
+      "de": 0.0,
+      "para": 115634.0,
+      "t": 1796212881806,
+      "fonte": "websocket",
+      "atraso_ms": 800
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "S",
+      "de": 115634.0,
+      "para": 8960.0,
+      "t": 1796212888606,
+      "fonte": "websocket",
+      "atraso_ms": 845
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "S",
+      "de": 8960.0,
+      "para": 0.0,
+      "t": 1796212889339,
+      "fonte": "websocket",
+      "atraso_ms": 847
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 8624661.0,
+      "para": 6468497.0,
+      "t": 1796212908707,
+      "fonte": "websocket",
+      "atraso_ms": 776
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 6468497.0,
+      "para": 4851374.0,
+      "t": 1796212916606,
+      "fonte": "websocket",
+      "atraso_ms": 845
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 4851374.0,
+      "para": 2425688.0,
+      "t": 1796212922109,
+      "fonte": "websocket",
+      "atraso_ms": 800
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "MON",
+      "de": 2425688.0,
+      "para": 0.0,
+      "t": 1796213132306,
+      "fonte": "websocket",
+      "atraso_ms": 986
+     },
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": 0.0,
+      "para": 2590679.0,
+      "t": 1796213145106,
+      "fonte": "websocket",
+      "atraso_ms": 1043
+     },
+     {
+      "w": "0x052634",
+      "moeda": "MEME",
+      "de": 2590679.0,
+      "para": 0.0,
+      "t": 1796213146017,
+      "fonte": "websocket",
+      "atraso_ms": 872
+     },
+     {
+      "w": "0x3e7cfa",
+      "moeda": "ZEC",
+      "de": 149.13,
+      "para": 278.32,
+      "t": 1796213159348,
+      "fonte": "websocket",
+      "atraso_ms": 827
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": 0.0,
+      "para": -9998.3,
+      "t": 1796213194020,
+      "fonte": "websocket",
+      "atraso_ms": 825
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "PNUT",
+      "de": -9998.3,
+      "para": 0.0,
+      "t": 1796213199207,
+      "fonte": "websocket",
+      "atraso_ms": 771
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "GRAM",
+      "de": 0.0,
+      "para": -278.0,
+      "t": 1796213248905,
+      "fonte": "websocket",
+      "atraso_ms": 837
+     },
+     {
+      "w": "0x3e7c16",
+      "moeda": "GRAM",
+      "de": -278.0,
+      "para": 0.0,
+      "t": 1796213253704,
+      "fonte": "websocket",
+      "atraso_ms": 762
+     }
+    ],
+    "retorno": {
+     "seletiva": -0.04961,
+     "rapida": -0.05201,
+     "agressiva": -0.07161,
+     "habilidade": 0.05276,
+     "longas": -0.03203,
+     "todas": -0.19335
+    },
+    "ordens": {
+     "seletiva": 2426,
+     "rapida": 2299,
+     "agressiva": 2143,
+     "habilidade": 1860,
+     "longas": 890,
+     "todas": 3452
+    }
+   },
+   "semente": {
+    "python": {
+     "seletiva": -0.04954,
+     "rapida": -0.05227,
+     "agressiva": -0.07275,
+     "habilidade": 0.05678,
+     "longas": -0.03126,
+     "todas": -0.17973
+    },
+    "rust": {
+     "seletiva": -0.04954,
+     "rapida": -0.05227,
+     "agressiva": -0.07275,
+     "habilidade": 0.05678,
+     "longas": -0.03126,
+     "todas": -0.17973
+    }
+   }
+  }
+ ]
+}

@@ -30,7 +30,7 @@ concurrency:
 jobs:
   rust:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 330   # o lado a lado pode rodar até 4 h (240 min)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,10 +66,15 @@ jobs:
       - name: Guardar o resultado
         if: github.event_name == 'workflow_dispatch' && inputs.minutos != '0'
         run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp vivo/gemeo/saida/rust_x_python.json "$RUNNER_TEMP/rxp.json"
+          git checkout -- . && git clean -fdq vivo/dados vivo/gemeo/saida || true    # o resto que o teste mexeu não vai junto
+          git pull -q --rebase origin main
+          cp "$RUNNER_TEMP/rxp.json" vivo/gemeo/saida/rust_x_python.json
           git add vivo/gemeo/saida/rust_x_python.json
           git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Copy em Rust: teste lado a lado com o Python"
-          for i in 1 2 3 4 5; do git -c rebase.autoStash=true pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*3)); done
+          git commit -q -m "Copy em Rust: teste lado a lado com o Python"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*3)); done
           exit 1
 
   maquina:

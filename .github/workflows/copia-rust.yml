@@ -15,6 +15,10 @@ on:
       minutos:
         description: "Minutos do teste lado a lado (0 = só compilar e conferir)"
         default: "20"
+      maquina:
+        description: "Testar a instalação na máquina (o copia_rs do atualizar.sh num Ubuntu limpo)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -67,3 +71,28 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Copy em Rust: teste lado a lado com o Python"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*3)); done
           exit 1
+
+  maquina:
+    # O mesmo passo que a VPS roda (a função copia_rs do vivo/atualizar.sh): baixa o binário da Release, confere o
+    # sha256, cria o serviço radar-rs e liga. Depois de 90 s confere que o robô está rodando e gravando a saída.
+    # Não publica nada no repositório (só o trecho do copia-rs é executado).
+    if: github.event_name == 'workflow_dispatch' && inputs.maquina
+    needs: rust
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar como a VPS
+        run: |
+          sudo useradd -r -m -s /bin/bash radar || true
+          sudo mkdir -p /opt/radar /var/lib/radar && sudo cp -r . /opt/radar/ && sudo chown -R radar:radar /opt/radar
+          sed -n '/^copia_rs() {/,/^}/p' vivo/atualizar.sh > /tmp/copia_rs.sh
+          sudo env DIR=/opt/radar REPO="${{ github.repository }}" ESTADO=/var/lib/radar SC=systemctl bash -c 'source /tmp/copia_rs.sh; copia_rs'
+          sleep 90
+          systemctl is-active radar-rs.service
+          sudo journalctl -u radar-rs -n 20 --no-pager
+          sudo test -s /opt/radar/vivo/gemeo/saida/copia_rs.json && echo "saída gravada" 
+          sudo python3 -c "import json;d=json.load(open('/opt/radar/vivo/gemeo/saida/copia_rs.json'));print(json.dumps(d['maquina'],ensure_ascii=False))"
+          echo "--- de novo (sem versão nova: não pode baixar nem reiniciar)"
+          sudo env DIR=/opt/radar REPO="${{ github.repository }}" ESTADO=/var/lib/radar SC=systemctl bash -c 'source /tmp/copia_rs.sh; copia_rs'
+          systemctl show -p NRestarts --value radar-rs.service

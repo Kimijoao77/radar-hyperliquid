@@ -1,4 +1,4 @@
-# Radar Hyperliquid — 2026-12-07 22:55 UTC
+# Radar Hyperliquid — 2026-12-07 23:01 UTC
 
 No radar: 23 carteiras promissoras (44 descartadas, 313 recusadas na triagem).
 
@@ -12,7 +12,7 @@ No radar: 23 carteiras promissoras (44 descartadas, 313 recusadas na triagem).
 - **Habilidade provável** `0x0fe269d6d9e04ecc659b6e3d582a7f35ce419e0f`  — 95 operações, resultado US$ 326,750, acerto 58 %, q = 0.0868. lucro consistente (q = 0,087) e continuou ganhando depois que entrou no radar
 - **Promissora** `0x84b2b687df7c99702e887849f8d99bfb0fed12f2`  — 61 operações, resultado US$ 391,981, acerto 95 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (14/20 operações)
 - **Promissora** `0xfbdeac3f327cb17ab0ca58775a97affbc7ea1f3e`  — 38 operações, resultado US$ 20,745, acerto 100 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (0/20 operações)
-- **Promissora** `0x7271468e822f541ab1144de3c37c83feff7ee826`  — 272 operações, resultado US$ 19,629, acerto 94 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (5/20 operações)
+- **Promissora** `0x7271468e822f541ab1144de3c37c83feff7ee826`  — 273 operações, resultado US$ 19,760, acerto 94 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (6/20 operações)
 - **Promissora** `0x2f14b03adbbc6d235cbbe21118a2487413ff6c93`  — 36 operações, resultado US$ 5,893, acerto 100 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xebe3c4e12791eeed4afcce9ab45aa4c0457560df`  — 327 operações, resultado US$ 236,714, acerto 46 %, q = 0.0005. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (16/20 operações)
 - **Promissora** `0xdc519874071cca5457fdf8b3c31760ac1ca16ef7`  — 42 operações, resultado US$ 4,260,702, acerto 64 %, q = 0.0015. números fortes (q = 0,001), falta confirmar no período acompanhado (0/20 operações)

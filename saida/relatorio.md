@@ -1,12 +1,12 @@
-# Radar Hyperliquid — 2026-12-08 01:01 UTC
+# Radar Hyperliquid — 2026-12-08 02:01 UTC
 
 No radar: 23 carteiras promissoras (44 descartadas, 313 recusadas na triagem).
 
-- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 11984 operações, resultado US$ 33,964, acerto 81 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 11998 operações, resultado US$ 33,978, acerto 81 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0xccf595171e2e56655fb4d386b7424da16be69d42`  — 946 operações, resultado US$ 40,468, acerto 97 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
-- **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 3693 operações, resultado US$ 19,575, acerto 81 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 3695 operações, resultado US$ 19,579, acerto 81 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x4276dcb71aa01041cecdac9eca20d621825927f1`  — 430 operações, resultado US$ 29,120, acerto 56 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
-- **Habilidade provável** `0xc5329be87ddadb4e5c8ef0bf01e9f1d43e041412`  — 260 operações, resultado US$ 189,933, acerto 81 %, q = 0.0015. lucro consistente (q = 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0xc5329be87ddadb4e5c8ef0bf01e9f1d43e041412`  — 261 operações, resultado US$ 190,790, acerto 81 %, q = 0.0005. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x3cc561c1276cccf56d74cc6d65c516ef88a998d2`  — 88 operações, resultado US$ 173,271, acerto 73 %, q = 0.0023. lucro consistente (q = 0,002) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x7f62c09129d1cfaf76980f17d97509f94dbc6924`  — 120 operações, resultado US$ 121,846, acerto 54 %, q = 0.0219. lucro consistente (q = 0,022) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x0fe269d6d9e04ecc659b6e3d582a7f35ce419e0f`  — 95 operações, resultado US$ 326,750, acerto 58 %, q = 0.0868. lucro consistente (q = 0,087) e continuou ganhando depois que entrou no radar
@@ -22,6 +22,6 @@ No radar: 23 carteiras promissoras (44 descartadas, 313 recusadas na triagem).
 - **Promissora** `0xc46f186051b5eb24cad2f052f5e92d36aec73148`  — 98 operações, resultado US$ 29,668, acerto 64 %, q = 0.0428. números fortes (q = 0,043), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0x24fb52e17e3d4fd62a119b8f53c1a3f3bfe65c2f`  — 85 operações, resultado US$ 1,106,613, acerto 54 %, q = 0.0084. tende a ganhar (q = 0,008), mas ainda sem constância suficiente
 - **Promissora** `0x30d2ebfc06e86c05ce3270f116a25aa0603d27c5`  — 69 operações, resultado US$ 75,461, acerto 29 %, q = 0.1302. tende a ganhar (q = 0,130), mas ainda sem constância suficiente
-- **Promissora** `0x329c787b163a730bd7900df2beb3ff4fe4670375`  — 336 operações, resultado US$ 35,434, acerto 48 %, q = 0.0708. números fortes (q = 0,071), falta confirmar no período acompanhado (15/20 operações)
+- **Promissora** `0x329c787b163a730bd7900df2beb3ff4fe4670375`  — 337 operações, resultado US$ 35,476, acerto 48 %, q = 0.0638. números fortes (q = 0,064), falta confirmar no período acompanhado (16/20 operações)
 - **Promissora** `0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0`  — 77 operações, resultado US$ 11,511, acerto 39 %, q = 0.191. tende a ganhar (q = 0,191), mas ainda sem constância suficiente
 - **Promissora** `0xf93d2fb3354b5091e7cd042e3686e287153b73d6`  — 53 operações, resultado US$ 50,484, acerto 55 %, q = 0.1062. tende a ganhar (q = 0,106), mas ainda sem constância suficiente

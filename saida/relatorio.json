@@ -71,7 +71,7 @@
      "exposicao_max": 0.02,
      "exposicao_mediana": 0.0,
      "exposicao_p90": 0.02,
-     "fotos": 954,
+     "fotos": 955,
      "posicionado": 0.012
     },
     "conta_ref": 18497.92,
@@ -958,11 +958,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 3,
-     "configurada_mediana": 3.0,
+     "configurada_mediana": 3,
      "exposicao_max": 6.82,
      "exposicao_mediana": 3.0,
      "exposicao_p90": 3.26,
-     "fotos": 954,
+     "fotos": 955,
      "posicionado": 1.0
     },
     "conta_ref": 49419.14,
@@ -1792,7 +1792,7 @@
      "t1": 1796742319329
     }
    ],
-   "saldo": 29434.19,
+   "saldo": 29354.38,
    "situacao": "observando"
   },
   {
@@ -1849,7 +1849,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 954,
+     "fotos": 955,
      "posicionado": 0.0
     },
     "conta_ref": 41195.4,
@@ -2731,7 +2731,7 @@
      "exposicao_max": 11.71,
      "exposicao_mediana": 5.27,
      "exposicao_p90": 9.69,
-     "fotos": 956,
+     "fotos": 957,
      "posicionado": 0.385
     },
     "conta_ref": 32172.4,
@@ -3644,11 +3644,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 25.0,
+     "configurada_mediana": 25,
      "exposicao_max": 37.83,
      "exposicao_mediana": 11.64,
      "exposicao_p90": 22.76,
-     "fotos": 802,
+     "fotos": 803,
      "posicionado": 0.988
     },
     "conta_ref": 40461.58,
@@ -4414,27 +4414,11 @@
      "t1": 1796753208072
     }
    ],
-   "saldo": 13354.82,
+   "saldo": 13566.14,
    "situacao": "observando"
   },
   {
    "abertas": [
-    {
-     "duracao_min": 0.0,
-     "entrada": 88.632792,
-     "fills": 10,
-     "lado": "long",
-     "liquidada": false,
-     "moeda": "xyz:SNDK",
-     "nocional": 133037.82,
-     "ordens_entrada": 4,
-     "parcial": false,
-     "resultado": -136.95,
-     "retorno": -0.00103,
-     "saida": 88.55488,
-     "t0": 1796310382112,
-     "t1": null
-    },
     {
      "duracao_min": 0.0,
      "entrada": 1446.947419,
@@ -4498,6 +4482,22 @@
      "saida": 0.0,
      "t0": 1796750159525,
      "t1": null
+    },
+    {
+     "duracao_min": 0.0,
+     "entrada": 133.818088,
+     "fills": 2,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "xyz:SPCX",
+     "nocional": 80157.03,
+     "ordens_entrada": 2,
+     "parcial": false,
+     "resultado": -6.41,
+     "retorno": -8e-05,
+     "saida": 0.0,
+     "t0": 1796757603854,
+     "t1": null
     }
    ],
    "antes": {
@@ -4531,17 +4531,17 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 10,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 14.12,
      "exposicao_mediana": 2.6,
      "exposicao_p90": 9.49,
-     "fotos": 219,
+     "fotos": 220,
      "posicionado": 1.0
     },
     "conta_ref": 156329.37,
     "dia0": "2026-09-01",
-    "giro_dia": 486613.48,
-    "n": 331,
+    "giro_dia": 486187.08,
+    "n": 332,
     "pnl_dia": [
      -1134.32,
      13321.47,
@@ -4641,36 +4641,36 @@
      0.0,
      0.0,
      26603.91,
-     3157.62
+     3157.6
     ],
     "por_atraso": {
      "120": {
-      "n": 302,
-      "resultado": 246659.92
+      "n": 303,
+      "resultado": 246659.91
      },
      "30": {
-      "n": 326,
-      "resultado": 239935.48
+      "n": 327,
+      "resultado": 239935.46
      },
      "300": {
-      "n": 279,
-      "resultado": 251593.52
+      "n": 280,
+      "resultado": 251593.51
      },
      "5": {
-      "n": 329,
-      "resultado": 239871.94
+      "n": 330,
+      "resultado": 239871.93
      },
      "60": {
-      "n": 318,
-      "resultado": 240738.63
+      "n": 319,
+      "resultado": 240738.62
      },
      "600": {
-      "n": 253,
-      "resultado": 246467.71
+      "n": 254,
+      "resultado": 246467.7
      }
     },
     "taxa_lado": 0.000265,
-    "total": 239871.17
+    "total": 239871.16
    },
    "copiavel": {
     "motivo": "",
@@ -4738,184 +4738,184 @@
      11816.92
     ],
     [
-     1789045266478,
-     13491.64
+     1789058715651,
+     13730.51
     ],
     [
      1789076513915,
      16535.81
     ],
     [
-     1789115731355,
-     14451.19
+     1789115918367,
+     14451.17
     ],
     [
      1789130597854,
      13391.94
     ],
     [
-     1789134407661,
-     13618.4
+     1789134553101,
+     13590.62
     ],
     [
      1789144023803,
      14034.34
     ],
     [
-     1789377767084,
-     13924.7
+     1789393912104,
+     14599.52
     ],
     [
      1789582248936,
      12568.47
     ],
     [
-     1789649389723,
-     11938.84
+     1789652030113,
+     11940.67
     ],
     [
      1789654470382,
      13657.25
     ],
     [
-     1789749533169,
-     11752.56
+     1789764706372,
+     11756.43
     ],
     [
      1789998275426,
      10256.97
     ],
     [
-     1790067374681,
-     9741.93
+     1790069355119,
+     9059.77
     ],
     [
      1790084005880,
      7596.04
     ],
     [
-     1790175357284,
-     7168.91
+     1790181148199,
+     7157.56
     ],
     [
-     1790338567046,
-     6094.83
+     1790354244613,
+     6227.39
     ],
     [
      1790603752752,
      6332.83
     ],
     [
-     1790614681569,
-     7643.33
+     1790682633642,
+     7419.51
     ],
     [
      1790793915900,
      7573.41
     ],
     [
-     1790936651163,
-     8293.16
+     1790944538516,
+     8068.51
     ],
     [
      1791269926202,
      7272.59
     ],
     [
-     1791383310562,
-     11176.52
+     1791383830476,
+     11200.65
     ],
     [
      1791385922397,
      10227.67
     ],
     [
-     1791449515601,
-     11758.84
+     1791449518132,
+     11758.82
     ],
     [
      1791479870637,
      15744.42
     ],
     [
-     1791981010915,
-     17350.85
+     1791981094000,
+     17308.8
     ],
     [
      1792416938313,
      18308.75
     ],
     [
-     1792528383494,
-     21351.69
+     1792531401965,
+     21351.67
     ],
     [
      1793286771746,
      21580.74
     ],
     [
-     1793950324347,
-     85476.51
+     1793966995482,
+     100357.24
     ],
     [
-     1794462383514,
-     106046.58
+     1794463993861,
+     105798.53
     ],
     [
-     1794674170683,
-     110139.87
+     1794675781718,
+     110056.62
     ],
     [
-     1794862873381,
-     116245.22
+     1794930648636,
+     116254.51
     ],
     [
-     1794931579256,
-     117477.36
+     1794931764119,
+     118727.38
     ],
     [
-     1795015156661,
-     116548.53
+     1795017740697,
+     116548.74
     ],
     [
-     1795122178402,
-     121175.32
+     1795124245643,
+     141430.68
     ],
     [
-     1795212753969,
-     145485.98
+     1795242853412,
+     145523.88
     ],
     [
-     1795449250650,
-     182930.77
+     1795453019308,
+     183750.41
     ],
     [
-     1795619149705,
-     189263.05
+     1795621439014,
+     193080.24
     ],
     [
-     1795770324484,
-     194731.79
+     1795777286345,
+     201829.96
     ],
     [
-     1796049395021,
+     1796125620502,
      205513.39
     ],
     [
-     1796222606876,
-     202270.49
+     1796223658998,
+     199803.22
     ],
     [
-     1796300418465,
-     209991.75
+     1796301059317,
+     210126.57
     ],
     [
-     1796312122691,
-     210109.64
+     1796639976436,
+     207470.61
     ],
     [
-     1796750159525,
-     239871.17
+     1796757603854,
+     239871.16
     ]
    ],
    "depois": {
@@ -4952,14 +4952,14 @@
      69,
      94,
      47,
-     63,
+     64,
      5,
      10
     ],
     "duracao_min": {
      "mediana": 82.9,
-     "p25": 11.0,
-     "p75": 1266.5
+     "p25": 11.1,
+     "p75": 1271.9
     },
     "horas_brt": [
      0,
@@ -4971,7 +4971,7 @@
      12,
      15,
      11,
-     26,
+     27,
      38,
      55,
      36,
@@ -4987,7 +4987,7 @@
      0,
      0
     ],
-    "long": 0.508,
+    "long": 0.509,
     "moedas": [
      [
       "xyz:SNDK",
@@ -5007,7 +5007,7 @@
      ],
      [
       "xyz:SPCX",
-      32
+      33
      ],
      [
       "HYPE",
@@ -5018,38 +5018,38 @@
     "pistas": [
      "costuma fazer preço médio quando a operação vai contra"
     ],
-    "preco_medio": 0.323,
+    "preco_medio": 0.322,
     "saida_ganho_limitada": 0.442,
     "saida_perda_a_mercado": 0.609,
-    "tamanho_medio": 143984.47,
-    "tamanho_variacao": 1.076,
+    "tamanho_medio": 143551.17,
+    "tamanho_variacao": 1.079,
     "tamanho_x_saldo": -0.04
    },
    "geral": {
-    "acerto": 0.453,
-    "dias": 97.9,
+    "acerto": 0.452,
+    "dias": 98.0,
     "duracao_mediana_min": 82.9,
     "fator_lucro": 3.92,
     "ganho_medio": 2147.26,
     "liquidacoes": 4,
     "maker": 0.398,
-    "metade1": 7678.62,
-    "metade2": 232192.55,
-    "n": 331,
-    "p": 0.0002,
-    "perda_media": -454.24,
+    "metade1": 6094.83,
+    "metade2": 233776.32,
+    "n": 332,
+    "p": 0.0005,
+    "perda_media": -451.75,
     "peso_top5": 0.93,
-    "por_dia": 3.38,
+    "por_dia": 3.39,
     "queda_max": 12355.42,
-    "resultado": 239871.17,
-    "retorno_medio": 0.0028,
-    "sem_melhor": 197901.73,
+    "resultado": 239871.16,
+    "retorno_medio": 0.00279,
+    "sem_melhor": 197901.72,
     "semanas": 15,
     "semanas_positivas": 0.8,
     "t": 4.61,
-    "taxas": 25228.48
+    "taxas": 25228.5
    },
-   "motivo": "lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar",
+   "motivo": "lucro consistente (q = 0,001) e continuou ganhando depois que entrou no radar",
    "na_entrada": {
     "allTime_pnl": 236787.7407,
     "allTime_roi": 1.5649,
@@ -5064,7 +5064,7 @@
    "nota": 4.68,
    "operador": {
     "nota": 1,
-    "ordens": 4027,
+    "ordens": 4029,
     "ordens_por_dia": 41.0,
     "rotulo": "Humano provável",
     "sinais": [
@@ -5112,24 +5112,8 @@
      }
     ]
    },
-   "q": 0.0005,
+   "q": 0.0011,
    "recentes": [
-    {
-     "duracao_min": 3.3,
-     "entrada": 51976.40048,
-     "fills": 2,
-     "lado": "long",
-     "liquidada": false,
-     "moeda": "BTC",
-     "nocional": 51456.64,
-     "ordens_entrada": 1,
-     "parcial": false,
-     "resultado": 37.8,
-     "retorno": 0.00073,
-     "saida": 52057.0,
-     "t0": 1796301059317,
-     "t1": 1796301258935
-    },
     {
      "duracao_min": 3068.1,
      "entrada": 91.971972,
@@ -5353,9 +5337,25 @@
      "saida": 46390.424749,
      "t0": 1796745739475,
      "t1": 1796750159525
+    },
+    {
+     "duracao_min": 46510.1,
+     "entrada": 129.47,
+     "fills": 2,
+     "lado": "long",
+     "liquidada": false,
+     "moeda": "xyz:SPCX",
+     "nocional": 129.47,
+     "ordens_entrada": 1,
+     "parcial": false,
+     "resultado": -0.01,
+     "retorno": -0.00011,
+     "saida": 133.740161,
+     "t0": 1793966995482,
+     "t1": 1796757603854
     }
    ],
-   "saldo": 8617.27,
+   "saldo": 8615.05,
    "situacao": "observando"
   },
   {
@@ -5428,7 +5428,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 958,
+     "fotos": 959,
      "posicionado": 0.0
     },
     "conta_ref": 57964.76,
@@ -6367,11 +6367,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40,
+     "configurada_mediana": 40.0,
      "exposicao_max": 40.13,
-     "exposicao_mediana": 10.43,
+     "exposicao_mediana": 10.42,
      "exposicao_p90": 15.62,
-     "fotos": 802,
+     "fotos": 803,
      "posicionado": 1.0
     },
     "conta_ref": 26700.32,
@@ -6756,7 +6756,7 @@
    "dias_faltam": 30.8,
    "dias_observada": 29.2,
    "estilo": {
-    "alavancagem_mediana": 10.43,
+    "alavancagem_mediana": 10.42,
     "dias_semana": [
      15,
      24,
@@ -7165,7 +7165,7 @@
      "t1": 1796753405430
     }
    ],
-   "saldo": 35212.69,
+   "saldo": 35755.29,
    "situacao": "observando"
   },
   {
@@ -7222,7 +7222,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 957,
+     "fotos": 958,
      "posicionado": null
     },
     "conta_ref": 216909.98,
@@ -8137,12 +8137,12 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 5,
-     "configurada_mediana": 3,
+     "configurada_mediana": 3.0,
      "exposicao_max": 3.4,
      "exposicao_mediana": 2.29,
      "exposicao_p90": 2.66,
-     "fotos": 613,
-     "posicionado": 0.785
+     "fotos": 614,
+     "posicionado": 0.786
     },
     "conta_ref": 339346.32,
     "dia0": "2026-10-01",
@@ -8934,7 +8934,7 @@
      "t1": 1796373319880
     }
    ],
-   "saldo": 185156.9,
+   "saldo": 184148.9,
    "situacao": "observando"
   },
   {
@@ -9053,9 +9053,9 @@
      "configurada_max": 10,
      "configurada_mediana": 10.0,
      "exposicao_max": 8.9,
-     "exposicao_mediana": 4.15,
+     "exposicao_mediana": 4.14,
      "exposicao_p90": 5.32,
-     "fotos": 219,
+     "fotos": 220,
      "posicionado": 1.0
     },
     "conta_ref": 105462.52,
@@ -9299,7 +9299,7 @@
    "dias_faltam": 51.8,
    "dias_observada": 8.2,
    "estilo": {
-    "alavancagem_mediana": 4.15,
+    "alavancagem_mediana": 4.14,
     "dias_semana": [
      5,
      3,
@@ -9710,7 +9710,7 @@
      "t1": 1796304144286
     }
    ],
-   "saldo": 113204.01,
+   "saldo": 114542.6,
    "situacao": "observando"
   },
   {
@@ -9729,6 +9729,22 @@
      "retorno": -0.0,
      "saida": 0.0,
      "t0": 1796748821507,
+     "t1": null
+    },
+    {
+     "duracao_min": 0.0,
+     "entrada": 2.993932,
+     "fills": 12,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "NEAR",
+     "nocional": 15993.89,
+     "ordens_entrada": 8,
+     "parcial": false,
+     "resultado": 1.41,
+     "retorno": 9e-05,
+     "saida": 2.98695,
+     "t0": 1796757386600,
      "t1": null
     }
    ],
@@ -9763,11 +9779,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 10,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 10.23,
-     "exposicao_mediana": 9.77,
+     "exposicao_mediana": 9.74,
      "exposicao_p90": 10.23,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": 1.0
     },
     "conta_ref": 21779.47,
@@ -10158,7 +10174,7 @@
    "dias_faltam": 58.8,
    "dias_observada": 1.2,
    "estilo": {
-    "alavancagem_mediana": 9.77,
+    "alavancagem_mediana": 9.74,
     "dias_semana": [
      28,
      42,
@@ -10277,8 +10293,8 @@
    "nota": 11.42,
    "operador": {
     "nota": 38,
-    "ordens": 4555,
-    "ordens_por_dia": 58.3,
+    "ordens": 4564,
+    "ordens_por_dia": 58.4,
     "rotulo": "Indefinido",
     "sinais": [
      {
@@ -10568,7 +10584,7 @@
      "t1": 1796757116396
     }
    ],
-   "saldo": 0.0,
+   "saldo": 1485.8,
    "situacao": "observando"
   },
   {
@@ -10625,8 +10641,8 @@
      "exposicao_max": 4.49,
      "exposicao_mediana": 3.71,
      "exposicao_p90": 4.47,
-     "fotos": 34,
-     "posicionado": 0.853
+     "fotos": 35,
+     "posicionado": 0.829
     },
     "conta_ref": 210710.99,
     "dia0": "2026-11-26",
@@ -11313,7 +11329,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": null
     },
     "conta_ref": 7444554.55,
@@ -12089,9 +12105,9 @@
      "configurada_max": 25,
      "configurada_mediana": 20,
      "exposicao_max": 6.42,
-     "exposicao_mediana": 6.01,
+     "exposicao_mediana": 6.02,
      "exposicao_p90": 6.21,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": 1.0
     },
     "conta_ref": 12856973.79,
@@ -12356,7 +12372,7 @@
    "dias_faltam": 58.8,
    "dias_observada": 1.2,
    "estilo": {
-    "alavancagem_mediana": 6.01,
+    "alavancagem_mediana": 6.02,
     "dias_semana": [
      2,
      9,
@@ -12765,7 +12781,7 @@
      "t1": 1796669939973
     }
    ],
-   "saldo": 4462023.58,
+   "saldo": 4451861.61,
    "situacao": "observando"
   },
   {
@@ -12882,11 +12898,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 10.0,
+     "configurada_mediana": 10,
      "exposicao_max": 27.58,
      "exposicao_mediana": 7.9,
      "exposicao_p90": 11.58,
-     "fotos": 417,
+     "fotos": 418,
      "posicionado": 1.0
     },
     "conta_ref": 596162.69,
@@ -13709,7 +13725,7 @@
      "t1": 1796688823968
     }
    ],
-   "saldo": 13275.65,
+   "saldo": 13559.87,
    "situacao": "observando"
   },
   {
@@ -13762,14 +13778,14 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 7,
-     "configurada_mediana": 4,
+     "configurada_mediana": 4.0,
      "exposicao_max": 2.13,
      "exposicao_mediana": 1.65,
      "exposicao_p90": 1.79,
-     "fotos": 417,
+     "fotos": 418,
      "posicionado": 1.0
     },
-    "conta_ref": 127093.97,
+    "conta_ref": 127102.33,
     "dia0": "2026-09-19",
     "giro_dia": 76884.72,
     "n": 46,
@@ -14492,7 +14508,7 @@
      "t1": 1794417819928
     }
    ],
-   "saldo": 154111.18,
+   "saldo": 154453.29,
    "situacao": "observando"
   },
   {
@@ -14545,11 +14561,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 3,
-     "configurada_mediana": 3.0,
+     "configurada_mediana": 3,
      "exposicao_max": 4.4,
      "exposicao_mediana": 4.26,
      "exposicao_p90": 4.38,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": 1.0
     },
     "conta_ref": 25875.51,
@@ -15315,7 +15331,7 @@
      "t1": 1796544145997
     }
    ],
-   "saldo": 23684.58,
+   "saldo": 23840.11,
    "situacao": "observando"
   },
   {
@@ -15436,7 +15452,7 @@
      "exposicao_max": 17.71,
      "exposicao_mediana": 8.16,
      "exposicao_p90": 11.39,
-     "fotos": 957,
+     "fotos": 958,
      "posicionado": 0.763
     },
     "conta_ref": 566588.08,
@@ -16349,7 +16365,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": null
     },
     "conta_ref": 76970.95,
@@ -17147,8 +17163,8 @@
      "exposicao_max": 15.9,
      "exposicao_mediana": 9.52,
      "exposicao_p90": 10.95,
-     "fotos": 219,
-     "posicionado": 0.639
+     "fotos": 220,
+     "posicionado": 0.635
     },
     "conta_ref": 178468.79,
     "dia0": "2026-09-01",
@@ -18007,7 +18023,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 34,
+     "fotos": 35,
      "posicionado": null
     },
     "conta_ref": 16589.17,
@@ -18917,7 +18933,7 @@
      "exposicao_max": 8.19,
      "exposicao_mediana": 5.38,
      "exposicao_p90": 8.08,
-     "fotos": 613,
+     "fotos": 614,
      "posicionado": 1.0
     },
     "conta_ref": 101188.94,
@@ -25383,7 +25399,7 @@
      1.0,
      0.000733,
      0.001298,
-     6.01
+     6.02
     ],
     "0x7271468e822f541ab1144de3c37c83feff7ee826": [
      -0.270075,
@@ -25391,7 +25407,7 @@
      0.942,
      0.004742,
      0.009734,
-     9.77
+     9.74
     ],
     "0x7f62c09129d1cfaf76980f17d97509f94dbc6924": [
      -0.013014,
@@ -25399,7 +25415,7 @@
      1.0,
      0.007043,
      0.016907,
-     10.43
+     10.42
     ],
     "0x84b2b687df7c99702e887849f8d99bfb0fed12f2": [
      0.0,
@@ -25461,8 +25477,8 @@
      0.170179,
      1.0,
      1.0,
-     0.003019,
-     0.006132,
+     0.003017,
+     0.006127,
      2.6
     ],
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": [
@@ -25487,7 +25503,7 @@
      1.0,
      8.5e-05,
      0.000167,
-     4.15
+     4.14
     ]
    },
    "2026-12-08": {
@@ -25569,7 +25585,7 @@
      1.0,
      0.000733,
      0.001298,
-     6.01
+     6.02
     ],
     "0x7271468e822f541ab1144de3c37c83feff7ee826": [
      -0.036106,
@@ -25577,7 +25593,7 @@
      0.942,
      0.004742,
      0.009734,
-     9.77
+     9.74
     ],
     "0x7f62c09129d1cfaf76980f17d97509f94dbc6924": [
      -0.006444,
@@ -25585,7 +25601,7 @@
      1.0,
      0.007043,
      0.016907,
-     10.43
+     10.42
     ],
     "0x84b2b687df7c99702e887849f8d99bfb0fed12f2": [
      0.0,
@@ -25644,11 +25660,11 @@
      null
     ],
     "0xebe3c4e12791eeed4afcce9ab45aa4c0457560df": [
-     0.020199,
+     0.020198,
      1.0,
      1.0,
-     0.003019,
-     0.006132,
+     0.003017,
+     0.006127,
      2.6
     ],
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": [
@@ -25673,7 +25689,7 @@
      1.0,
      8.5e-05,
      0.000167,
-     4.15
+     4.14
     ]
    }
   },
@@ -25691,8 +25707,8 @@
  ],
  "descartadas": 44,
  "fila": 0,
- "gerado": 1796757381505,
- "gerado_txt": "2026-12-08 19:16 UTC",
+ "gerado": 1796757660719,
+ "gerado_txt": "2026-12-08 19:21 UTC",
  "nomes": {
   "habilidade": "Habilidade provável",
   "observando": "Em observação",
@@ -25719,12 +25735,12 @@
  },
  "ultima_coleta": {
   "carteiras": 23,
-  "em": 1796757372863,
+  "em": 1796757653069,
   "erros": 0,
   "fila": 0,
-  "fills_novos": 47,
+  "fills_novos": 14,
   "minutos": 0.1,
-  "peso_gasto": 511
+  "peso_gasto": 508
  },
  "ultimo_filtro": {
   "cortes": {

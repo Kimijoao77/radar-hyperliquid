@@ -1,5 +1,5 @@
 {
- "ate": 1797023520000,
+ "ate": 1797027120000,
  "inicio": 1793674800000,
  "variantes": {
   "agressiva": {
@@ -6879,6 +6879,14 @@
     [
      1797023520000,
      -0.08973
+    ],
+    [
+     1797026400000,
+     -0.09015
+    ],
+    [
+     1797027120000,
+     -0.08944
     ]
    ],
    "fora": {
@@ -6898,26 +6906,6 @@
     "0xfc98b6ec7f59ea13354bae6171a9120692fb8777": "91 % das ordens em mercados de terceiros (xyz:…), que têm saldo separado: não dá para copiar na proporção certa"
    },
    "log": [
-    {
-     "lado": "compra",
-     "moeda": "XRP",
-     "px": 0.738134,
-     "realizado": 2.96,
-     "resultado": 2.87,
-     "t": 1796516648889,
-     "valor": 197.18,
-     "w": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c"
-    },
-    {
-     "lado": "compra",
-     "moeda": "XRP",
-     "px": 0.740048,
-     "realizado": 3.28,
-     "resultado": 3.16,
-     "t": 1796517175803,
-     "valor": 264.97,
-     "w": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c"
-    },
     {
      "lado": "compra",
      "moeda": "XRP",
@@ -9902,6 +9890,26 @@
      "t": 1797002032799,
      "valor": 295.0,
      "w": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.500926,
+     "realizado": 0.0,
+     "resultado": -1.41,
+     "t": 1797025657939,
+     "valor": 3135.54,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.540756,
+     "realizado": 0.0,
+     "resultado": -0.77,
+     "t": 1797025750879,
+     "valor": 1708.67,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     }
    ],
    "pulos": {
@@ -10053,7 +10061,7 @@
      "ordens": 91,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1045.62,
+     "patrimonio": 1044.66,
      "pico": 1133.8910655909795,
      "pos": {
       "BTC": [
@@ -10441,18 +10449,23 @@
     },
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": {
      "capital": 1000.0,
-     "colateral": 992.6892469930094,
-     "expo_max": 1.4019569190283299,
+     "colateral": 990.5093520269447,
+     "expo_max": 4.891895447457565,
      "fator": 1.0,
      "inicio": 1796612400000,
-     "ordens": 4,
+     "ordens": 6,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 992.69,
-     "pico": 1000.0,
-     "pos": {},
-     "taxas": 2.250394958281764,
-     "ult": 1796845021492,
+     "patrimonio": 1003.21,
+     "pico": 1003.2095071257647,
+     "pos": {
+      "HYPE": [
+       81.39483485776937,
+       59.51496853779466
+      ]
+     },
+     "taxas": 4.430289924346376,
+     "ult": 1797025690879,
      "vivo": true,
      "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     },
@@ -17368,6 +17381,14 @@
     ],
     [
      1797023520000,
+     0.02354
+    ],
+    [
+     1797026400000,
+     0.02354
+    ],
+    [
+     1797027120000,
      0.02354
     ]
    ],
@@ -27422,6 +27443,14 @@
     [
      1797023520000,
      -0.04703
+    ],
+    [
+     1797026400000,
+     -0.04768
+    ],
+    [
+     1797027120000,
+     -0.04683
     ]
    ],
    "fora": {
@@ -27451,16 +27480,6 @@
     "0xfc98b6ec7f59ea13354bae6171a9120692fb8777": "segura as posições 54.5 min (mediana): curto demais para copiar com atraso"
    },
    "log": [
-    {
-     "lado": "venda",
-     "moeda": "ZEC",
-     "px": 843.84853,
-     "realizado": 18.84,
-     "resultado": 18.7,
-     "t": 1796112431484,
-     "valor": 305.6,
-     "w": "0x3e7cfa1e99843d0d0887db4e6d0b89fb0c346e99"
-    },
     {
      "lado": "venda",
      "moeda": "NEAR",
@@ -30461,10 +30480,20 @@
      "t": 1797019230446,
      "valor": 181.28,
      "w": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.500926,
+     "realizado": 0.0,
+     "resultado": -1.34,
+     "t": 1797025657939,
+     "valor": 2979.56,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     }
    ],
    "pulos": {
-    "ordem pequena": 175
+    "ordem pequena": 176
    },
    "subs": {
     "0x04c18cbf703c72591f1800b52d801a948f55e00c": {
@@ -30561,7 +30590,7 @@
      "ordens": 72,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1028.63,
+     "patrimonio": 1028.45,
      "pico": 1073.245179536022,
      "pos": {
       "BTC": [
@@ -30752,7 +30781,7 @@
      "ordens": 231,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1058.67,
+     "patrimonio": 1056.27,
      "pico": 1248.6372936822845,
      "pos": {
       "ADA": [
@@ -30859,18 +30888,23 @@
     },
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": {
      "capital": 1000.0,
-     "colateral": 992.6892469930094,
-     "expo_max": 1.4019569190283299,
+     "colateral": 991.3484464443271,
+     "expo_max": 3.0085764737392764,
      "fator": 1.0,
      "inicio": 1796612400000,
-     "ordens": 4,
+     "ordens": 5,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 992.69,
+     "patrimonio": 999.87,
      "pico": 1000.0,
-     "pos": {},
-     "taxas": 2.250394958281764,
-     "ult": 1796845021492,
+     "pos": {
+      "HYPE": [
+       50.07580540227982,
+       59.50092566486941
+      ]
+     },
+     "taxas": 3.591195506964047,
+     "ult": 1797025690879,
      "vivo": true,
      "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     },
@@ -37787,6 +37821,14 @@
     [
      1797023520000,
      -0.06117
+    ],
+    [
+     1797026400000,
+     -0.06083
+    ],
+    [
+     1797027120000,
+     -0.05984
     ]
    ],
    "fora": {
@@ -37806,16 +37848,6 @@
     "0xfc98b6ec7f59ea13354bae6171a9120692fb8777": "91 % das ordens em mercados de terceiros (xyz:…), que têm saldo separado: não dá para copiar na proporção certa"
    },
    "log": [
-    {
-     "lado": "compra",
-     "moeda": "BTC",
-     "px": 47097.436315,
-     "realizado": -246.06,
-     "resultado": -248.75,
-     "t": 1796655813972,
-     "valor": 5972.83,
-     "w": "0x7f62c09129d1cfaf76980f17d97509f94dbc6924"
-    },
     {
      "lado": "venda",
      "moeda": "BTC",
@@ -40807,10 +40839,20 @@
      "t": 1797019180446,
      "valor": 180.16,
      "w": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.46145,
+     "realizado": 0.0,
+     "resultado": -1.32,
+     "t": 1797025607939,
+     "valor": 2942.39,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     }
    ],
    "pulos": {
-    "ordem pequena": 341
+    "ordem pequena": 342
    },
    "subs": {
     "0x04c18cbf703c72591f1800b52d801a948f55e00c": {
@@ -40890,7 +40932,7 @@
      "ordens": 35,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1172.46,
+     "patrimonio": 1209.73,
      "pico": 1386.4789980692694,
      "pos": {
       "HYPE": [
@@ -40963,7 +41005,7 @@
      "ordens": 71,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1027.64,
+     "patrimonio": 1027.44,
      "pico": 1072.196688057132,
      "pos": {
       "BTC": [
@@ -41188,7 +41230,7 @@
      "ordens": 234,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1052.39,
+     "patrimonio": 1050.05,
      "pico": 1250.7812043102786,
      "pos": {
       "ADA": [
@@ -41380,18 +41422,23 @@
     },
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": {
      "capital": 1000.0,
-     "colateral": 980.3059019573906,
-     "expo_max": 1.4019569190283299,
+     "colateral": 978.9818272832642,
+     "expo_max": 3.008576473739277,
      "fator": 1.0,
      "inicio": 1796612400000,
-     "ordens": 4,
+     "ordens": 5,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 980.31,
+     "patrimonio": 989.35,
      "pico": 1000.0,
-     "pos": {},
-     "taxas": 2.237752308767431,
-     "ult": 1796845021492,
+     "pos": {
+      "HYPE": [
+       49.48396284068134,
+       59.46144964578576
+      ]
+     },
+     "taxas": 3.5618269828937295,
+     "ult": 1797025690879,
      "vivo": true,
      "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     },
@@ -48308,6 +48355,14 @@
     [
      1797023520000,
      -0.05925
+    ],
+    [
+     1797026400000,
+     -0.05896
+    ],
+    [
+     1797027120000,
+     -0.05797
     ]
    ],
    "fora": {
@@ -48327,16 +48382,6 @@
     "0xfc98b6ec7f59ea13354bae6171a9120692fb8777": "91 % das ordens em mercados de terceiros (xyz:…), que têm saldo separado: não dá para copiar na proporção certa"
    },
    "log": [
-    {
-     "lado": "venda",
-     "moeda": "BTC",
-     "px": 47493.749588,
-     "realizado": 0.0,
-     "resultado": -0.04,
-     "t": 1796618828729,
-     "valor": 79.27,
-     "w": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5"
-    },
     {
      "lado": "venda",
      "moeda": "ETH",
@@ -51328,10 +51373,20 @@
      "t": 1797019230446,
      "valor": 181.28,
      "w": "0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.500926,
+     "realizado": 0.0,
+     "resultado": -1.34,
+     "t": 1797025657939,
+     "valor": 2979.56,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     }
    ],
    "pulos": {
-    "ordem pequena": 373
+    "ordem pequena": 374
    },
    "subs": {
     "0x04c18cbf703c72591f1800b52d801a948f55e00c": {
@@ -51411,7 +51466,7 @@
      "ordens": 36,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1181.08,
+     "patrimonio": 1218.68,
      "pico": 1391.7488839288612,
      "pos": {
       "HYPE": [
@@ -51484,7 +51539,7 @@
      "ordens": 72,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1028.63,
+     "patrimonio": 1028.45,
      "pico": 1073.245179536022,
      "pos": {
       "BTC": [
@@ -51709,7 +51764,7 @@
      "ordens": 231,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1058.67,
+     "patrimonio": 1056.27,
      "pico": 1248.6372936822845,
      "pos": {
       "ADA": [
@@ -51901,18 +51956,23 @@
     },
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": {
      "capital": 1000.0,
-     "colateral": 992.6892469930094,
-     "expo_max": 1.4019569190283299,
+     "colateral": 991.3484464443271,
+     "expo_max": 3.0085764737392764,
      "fator": 1.0,
      "inicio": 1796612400000,
-     "ordens": 4,
+     "ordens": 5,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 992.69,
+     "patrimonio": 999.87,
      "pico": 1000.0,
-     "pos": {},
-     "taxas": 2.250394958281764,
-     "ult": 1796845021492,
+     "pos": {
+      "HYPE": [
+       50.07580540227982,
+       59.50092566486941
+      ]
+     },
+     "taxas": 3.591195506964047,
+     "ult": 1797025690879,
      "vivo": true,
      "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     },
@@ -58829,6 +58889,14 @@
     [
      1797023520000,
      -0.26772
+    ],
+    [
+     1797026400000,
+     -0.26569
+    ],
+    [
+     1797027120000,
+     -0.26052
     ]
    ],
    "fora": {
@@ -58843,46 +58911,6 @@
     "0xfc98b6ec7f59ea13354bae6171a9120692fb8777": "91 % das ordens em mercados de terceiros (xyz:…), que têm saldo separado: não dá para copiar na proporção certa"
    },
    "log": [
-    {
-     "lado": "compra",
-     "moeda": "HYPE",
-     "px": 61.947973,
-     "realizado": 0.0,
-     "resultado": -0.12,
-     "t": 1796844420110,
-     "valor": 272.32,
-     "w": "0x2f14b03adbbc6d235cbbe21118a2487413ff6c93"
-    },
-    {
-     "lado": "venda",
-     "moeda": "HYPE",
-     "px": 61.740556,
-     "realizado": -6.05,
-     "resultado": -6.17,
-     "t": 1796844586736,
-     "valor": 265.88,
-     "w": "0x2f14b03adbbc6d235cbbe21118a2487413ff6c93"
-    },
-    {
-     "lado": "compra",
-     "moeda": "HYPE",
-     "px": 61.944499,
-     "realizado": 0.0,
-     "resultado": -0.11,
-     "t": 1796844755856,
-     "valor": 249.23,
-     "w": "0x2f14b03adbbc6d235cbbe21118a2487413ff6c93"
-    },
-    {
-     "lado": "venda",
-     "moeda": "BTC",
-     "px": 49643.382529,
-     "realizado": 0.0,
-     "resultado": -0.55,
-     "t": 1796843204763,
-     "valor": 1212.45,
-     "w": "0x30d2ebfc06e86c05ce3270f116a25aa0603d27c5"
-    },
     {
      "lado": "compra",
      "moeda": "BTC",
@@ -61842,10 +61870,50 @@
      "t": 1797021742405,
      "valor": 1132.96,
      "w": "0xc5329be87ddadb4e5c8ef0bf01e9f1d43e041412"
+    },
+    {
+     "lado": "compra",
+     "moeda": "USELESS",
+     "px": 0.073482,
+     "realizado": 0.0,
+     "resultado": -0.07,
+     "t": 1797023758335,
+     "valor": 163.39,
+     "w": "0x3e7c16408c6691e0218167cee78bec7ebad03909"
+    },
+    {
+     "lado": "venda",
+     "moeda": "USELESS",
+     "px": 0.073428,
+     "realizado": -0.12,
+     "resultado": -0.19,
+     "t": 1797023764131,
+     "valor": 163.27,
+     "w": "0x3e7c16408c6691e0218167cee78bec7ebad03909"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.500926,
+     "realizado": 0.0,
+     "resultado": -1.41,
+     "t": 1797025657939,
+     "valor": 3135.54,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
+    },
+    {
+     "lado": "compra",
+     "moeda": "HYPE",
+     "px": 59.540756,
+     "realizado": 0.0,
+     "resultado": -0.77,
+     "t": 1797025750879,
+     "valor": 1708.67,
+     "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     }
    ],
    "pulos": {
-    "ordem pequena": 328
+    "ordem pequena": 329
    },
    "subs": {
     "0x04c18cbf703c72591f1800b52d801a948f55e00c": {
@@ -61942,7 +62010,7 @@
      "ordens": 37,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 876.06,
+     "patrimonio": 984.1,
      "pico": 1610.96783993131,
      "pos": {
       "HYPE": [
@@ -61991,18 +62059,18 @@
     },
     "0x3e7c16408c6691e0218167cee78bec7ebad03909": {
      "capital": 1000.0,
-     "colateral": 903.4318095340454,
+     "colateral": 903.1634114684629,
      "expo_max": 2.110809083562512,
      "fator": 1.0,
      "inicio": 1793674800000,
-     "ordens": 674,
+     "ordens": 676,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 903.43,
+     "patrimonio": 903.16,
      "pico": 1000.0,
      "pos": {},
-     "taxas": 53.80732761756448,
-     "ult": 1797021440446,
+     "taxas": 53.95432424763524,
+     "ult": 1797026624808,
      "vivo": true,
      "w": "0x3e7c16408c6691e0218167cee78bec7ebad03909"
     },
@@ -62066,7 +62134,7 @@
      "ordens": 104,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1049.1,
+     "patrimonio": 1047.0,
      "pico": 1176.6031208132483,
      "pos": {
       "BTC": [
@@ -62172,7 +62240,7 @@
      "ordens": 186,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 3005.83,
+     "patrimonio": 3103.45,
      "pico": 8680.517382086628,
      "pos": {
       "BTC": [
@@ -62223,7 +62291,7 @@
      "ordens": 71,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1494.59,
+     "patrimonio": 1520.07,
      "pico": 3176.5479495873133,
      "pos": {
       "NEAR": [
@@ -62313,7 +62381,7 @@
      "ordens": 251,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 1055.27,
+     "patrimonio": 1080.82,
      "pico": 2498.229481246317,
      "pos": {
       "ADA": [
@@ -62389,7 +62457,7 @@
      "ordens": 1050,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 283.13,
+     "patrimonio": 291.39,
      "pico": 2089.399650164997,
      "pos": {
       "ETH": [
@@ -62398,7 +62466,7 @@
       ]
      },
      "taxas": 1490.087916156947,
-     "ult": 1797021682405,
+     "ult": 1797023494031,
      "vivo": true,
      "w": "0xc5329be87ddadb4e5c8ef0bf01e9f1d43e041412"
     },
@@ -62523,18 +62591,23 @@
     },
     "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0": {
      "capital": 1000.0,
-     "colateral": 992.6892469930094,
-     "expo_max": 1.4019569190283299,
+     "colateral": 990.5093520269447,
+     "expo_max": 4.891895447457565,
      "fator": 1.0,
      "inicio": 1796612400000,
-     "ordens": 4,
+     "ordens": 6,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 992.69,
-     "pico": 1000.0,
-     "pos": {},
-     "taxas": 2.250394958281764,
-     "ult": 1796845021492,
+     "patrimonio": 1003.21,
+     "pico": 1003.2095071257647,
+     "pos": {
+      "HYPE": [
+       81.39483485776937,
+       59.51496853779466
+      ]
+     },
+     "taxas": 4.430289924346376,
+     "ult": 1797025690879,
      "vivo": true,
      "w": "0xf83a6fc4394ce4127b5e5aed9d5100e151e4e4d0"
     },
@@ -62547,7 +62620,7 @@
      "ordens": 29,
      "parou": null,
      "parou_em": null,
-     "patrimonio": 46.04,
+     "patrimonio": 46.66,
      "pico": 1054.3551478616075,
      "pos": {
       "ALGO": [

@@ -1,0 +1,81 @@
+gerado: 2026-12-12 18:28 UTC
+ligada há: up 3 weeks, 5 hours, 11 minutes
+ 18:28:54 up 21 days,  5:11,  0 user,  load average: 0.00, 0.03, 0.00
+
+               total        used        free      shared  buff/cache   available
+Mem:             955         353         219           0         542         601
+Swap:           2399          41        2358
+
+/dev/vda2        23G  7.5G   15G  35% /
+
+motor: active desde Wed 2026-12-09 06:10:32 UTC
+reinícios do motor: 0
+copia-rs (Rust): active · versão f1cb3ee · reinícios 0
+
+== memória e travamentos (kernel, últimas 24 h) ==
+
+== motor (últimas linhas) ==
+-- No entries --
+
+== atualização (últimas linhas) ==
+Dec 12 18:23:54 radar runuser[1248610]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:23:54 radar runuser[1248613]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:23:55 radar runuser[1248613]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:23:55 radar systemd[1]: radar-atualiza.service: Deactivated successfully.
+Dec 12 18:23:55 radar systemd[1]: Finished radar-atualiza.service - Radar: baixa o codigo novo e publica os resultados.
+Dec 12 18:23:55 radar systemd[1]: radar-atualiza.service: Consumed 1.066s CPU time.
+Dec 12 18:28:01 radar systemd[1]: Starting radar-atualiza.service - Radar: baixa o codigo novo e publica os resultados...
+Dec 12 18:28:01 radar runuser[1248740]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:01 radar runuser[1248740]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:01 radar runuser[1248744]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:01 radar runuser[1248744]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:02 radar runuser[1248761]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:02 radar runuser[1248761]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:02 radar runuser[1248764]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:02 radar runuser[1248764]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:02 radar runuser[1248767]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:02 radar runuser[1248767]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:07 radar runuser[1248781]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:08 radar runuser[1248781]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:18 radar runuser[1248797]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:18 radar runuser[1248797]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:33 radar runuser[1248818]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:34 radar runuser[1248818]: pam_unix(runuser:session): session closed for user radar
+Dec 12 18:28:54 radar runuser[1248838]: pam_unix(runuser:session): session opened for user radar(uid=999) by (uid=0)
+Dec 12 18:28:54 radar runuser[1248838]: pam_unix(runuser:session): session closed for user radar
+
+== último envio ao GitHub que falhou ==
+fatal: It seems that there is already a rebase-merge directory, and
+I wonder if you are in the middle of another rebase.  If that is the
+case, please try
+	git rebase (--continue | --abort | --skip)
+If that is not the case, please
+	rm -fr ".git/rebase-merge"
+and run me again.  I am stopping in case you still have something
+valuable there.
+
+
+== git ==
+## main...origin/main [ahead 1692, behind 503]
+ M saida/maquina.json
+ M vivo/atualizar.sh
+ M vivo/dados/copia_estado.json
+ M vivo/dados/copia_rs_estado.json
+ M vivo/dados/medidas.json
+ M vivo/diagnostico.txt
+ M vivo/gemeo/gemeos.json
+ M vivo/gemeo/lab/dados/cofres_estado.json
+ M vivo/gemeo/lab/dados/concentradas_estado.json
+ M vivo/gemeo/lab/dados/grade_funding.json
+ M vivo/gemeo/saida/cofres.json
+ M vivo/gemeo/saida/concentradas.json
+ M vivo/gemeo/saida/copia_fiel.json
+ M vivo/gemeo/saida/copia_rs.json
+25fe5e8c3 Máquina: 2026-12-12 18:17 UTC
+2052d0371 Máquina: 2026-12-12 18:02 UTC
+944beb2df Máquina: 2026-12-12 17:47 UTC
+fd20963de Máquina: 2026-12-12 17:32 UTC
+b91332f9e Máquina: 2026-12-12 17:17 UTC
+a5a834bd9 Robôs: 2026-12-12 17:38 UTC
+4e13520d4 Robôs: 2026-12-12 16:35 UTC
+042ab0bad Robôs: 2026-12-12 15:36 UTC

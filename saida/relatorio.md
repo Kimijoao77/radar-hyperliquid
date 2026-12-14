@@ -1,8 +1,8 @@
-# Radar Hyperliquid — 2026-12-14 17:16 UTC
+# Radar Hyperliquid — 2026-12-14 18:16 UTC
 
 No radar: 25 carteiras promissoras (48 descartadas, 355 recusadas na triagem).
 
-- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 13297 operações, resultado US$ 37,351, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 13301 operações, resultado US$ 37,352, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0xccf595171e2e56655fb4d386b7424da16be69d42`  — 1040 operações, resultado US$ 45,460, acerto 97 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 3836 operações, resultado US$ 19,732, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x4276dcb71aa01041cecdac9eca20d621825927f1`  — 435 operações, resultado US$ 29,508, acerto 57 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
@@ -15,7 +15,7 @@ No radar: 25 carteiras promissoras (48 descartadas, 355 recusadas na triagem).
 - **Promissora** `0x61913cc83c738726559b7b3b206345b0192353e1`  — 113 operações, resultado US$ 24,028, acerto 83 %, q = 0.0006. números fortes (q = menos de 0,001), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xdc519874071cca5457fdf8b3c31760ac1ca16ef7`  — 42 operações, resultado US$ 4,260,702, acerto 64 %, q = 0.0016. números fortes (q = 0,002), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xbad27601efdf6e5e0d025c72f7e9ce98fc2a7968`  — 65 operações, resultado US$ 367,945, acerto 77 %, q = 0.0013. números fortes (q = 0,001), falta confirmar no período acompanhado (0/20 operações)
-- **Promissora** `0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5`  — 44 operações, resultado US$ 4,404,944, acerto 86 %, q = 0.0042. números fortes (q = 0,004), falta confirmar no período acompanhado (4/20 operações)
+- **Promissora** `0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5`  — 45 operações, resultado US$ 4,436,565, acerto 87 %, q = 0.0066. números fortes (q = 0,007), falta confirmar no período acompanhado (5/20 operações)
 - **Promissora** `0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c`  — 100 operações, resultado US$ 297,219, acerto 55 %, q = 0.0066. números fortes (q = 0,007), falta confirmar no período acompanhado (16/20 operações)
 - **Promissora** `0xb500db6beeef74976961fe3e1d70158fcbf64ceb`  — 44 operações, resultado US$ 67,669, acerto 70 %, q = 0.0201. tende a ganhar (q = 0,020), mas ainda sem constância suficiente
 - **Promissora** `0x9a4071c079f245a0df983fe66d213db828c57097`  — 46 operações, resultado US$ 27,270, acerto 65 %, q = 0.0201. números fortes (q = 0,020), falta confirmar no período acompanhado (0/20 operações)

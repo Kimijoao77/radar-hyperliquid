@@ -1,11 +1,11 @@
-# Radar Hyperliquid — 2026-12-16 03:46 UTC
+# Radar Hyperliquid — 2026-12-16 04:46 UTC
 
 No radar: 24 carteiras promissoras (49 descartadas, 355 recusadas na triagem).
 
-- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 13584 operações, resultado US$ 38,550, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 13587 operações, resultado US$ 38,557, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0xccf595171e2e56655fb4d386b7424da16be69d42`  — 1064 operações, resultado US$ 46,346, acerto 97 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
-- **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 3881 operações, resultado US$ 19,989, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
-- **Habilidade provável** `0xe1232ff2f459004543b6993d7ab0a70846e8142c`  — 68 operações, resultado US$ 156,558, acerto 91 %, q = 0.0575. lucro consistente (q = 0,057) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 3882 operações, resultado US$ 19,991, acerto 81 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0xe1232ff2f459004543b6993d7ab0a70846e8142c`  — 69 operações, resultado US$ 162,078, acerto 91 %, q = 0.0556. lucro consistente (q = 0,056) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x4276dcb71aa01041cecdac9eca20d621825927f1`  — 435 operações, resultado US$ 29,508, acerto 57 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x2f14b03adbbc6d235cbbe21118a2487413ff6c93`  — 57 operações, resultado US$ 7,614, acerto 96 %, q = 0.0006. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x3cc561c1276cccf56d74cc6d65c516ef88a998d2`  — 88 operações, resultado US$ 173,271, acerto 73 %, q = 0.0024. lucro consistente (q = 0,002) e continuou ganhando depois que entrou no radar
@@ -16,7 +16,7 @@ No radar: 24 carteiras promissoras (49 descartadas, 355 recusadas na triagem).
 - **Promissora** `0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5`  — 53 operações, resultado US$ 5,608,160, acerto 87 %, q = 0.0015. números fortes (q = 0,002), falta confirmar no período acompanhado (11/20 operações)
 - **Promissora** `0xdc519874071cca5457fdf8b3c31760ac1ca16ef7`  — 42 operações, resultado US$ 4,260,702, acerto 64 %, q = 0.0015. números fortes (q = 0,002), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xbad27601efdf6e5e0d025c72f7e9ce98fc2a7968`  — 65 operações, resultado US$ 367,945, acerto 77 %, q = 0.0013. números fortes (q = 0,001), falta confirmar no período acompanhado (0/20 operações)
-- **Promissora** `0xb500db6beeef74976961fe3e1d70158fcbf64ceb`  — 44 operações, resultado US$ 67,669, acerto 70 %, q = 0.0205. tende a ganhar (q = 0,021), mas ainda sem constância suficiente
+- **Promissora** `0xb500db6beeef74976961fe3e1d70158fcbf64ceb`  — 45 operações, resultado US$ 76,039, acerto 71 %, q = 0.0203. tende a ganhar (q = 0,020), mas ainda sem constância suficiente
 - **Promissora** `0x9a4071c079f245a0df983fe66d213db828c57097`  — 46 operações, resultado US$ 27,270, acerto 65 %, q = 0.0205. números fortes (q = 0,021), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xc46f186051b5eb24cad2f052f5e92d36aec73148`  — 99 operações, resultado US$ 29,644, acerto 64 %, q = 0.0342. números fortes (q = 0,034), falta confirmar no período acompanhado (0/20 operações)
 - **Promissora** `0xa1d4fc32f21d9d77a4c20a6ac4b748815912c07c`  — 103 operações, resultado US$ 290,472, acerto 53 %, q = 0.0141. números fortes (q = 0,014), falta confirmar no período acompanhado (19/20 operações)

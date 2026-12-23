@@ -1,8 +1,8 @@
-# Radar Hyperliquid — 2026-12-23 07:27 UTC
+# Radar Hyperliquid — 2026-12-23 08:27 UTC
 
 No radar: 27 carteiras promissoras (52 descartadas, 408 recusadas na triagem).
 
-- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 15026 operações, resultado US$ 43,767, acerto 81 %, q = 0.0007. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
+- **Habilidade provável** `0x3e7c16408c6691e0218167cee78bec7ebad03909`  — 15031 operações, resultado US$ 43,769, acerto 81 %, q = 0.0007. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0xccf595171e2e56655fb4d386b7424da16be69d42`  — 1128 operações, resultado US$ 49,910, acerto 98 %, q = 0.0007. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0x0526345bf8e09eb32256008c2844c8949ee3bb9a`  — 4007 operações, resultado US$ 20,594, acerto 81 %, q = 0.0007. lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar
 - **Habilidade provável** `0xe1232ff2f459004543b6993d7ab0a70846e8142c`  — 98 operações, resultado US$ 270,069, acerto 94 %, q = 0.0017. lucro consistente (q = 0,002) e continuou ganhando depois que entrou no radar

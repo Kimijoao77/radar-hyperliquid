@@ -1,4 +1,4 @@
-# Radar Hyperliquid — 2026-12-25 02:11 UTC
+# Radar Hyperliquid — 2026-12-25 02:13 UTC
 
 No radar: 25 carteiras promissoras (54 descartadas, 408 recusadas na triagem).
 

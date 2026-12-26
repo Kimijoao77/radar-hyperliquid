@@ -71,7 +71,7 @@
      "exposicao_max": 0.34,
      "exposicao_mediana": 0.0,
      "exposicao_p90": 0.27,
-     "fotos": 1452,
+     "fotos": 1453,
      "posicionado": 0.011
     },
     "conta_ref": 18497.92,
@@ -866,22 +866,6 @@
    "abertas": [
     {
      "duracao_min": 0.0,
-     "entrada": 0.002987,
-     "fills": 1,
-     "lado": "short",
-     "liquidada": false,
-     "moeda": "PUMP",
-     "nocional": 2004.02,
-     "ordens_entrada": 1,
-     "parcial": false,
-     "resultado": -0.82,
-     "retorno": -0.00041,
-     "saida": 0.0,
-     "t0": 1798102099190,
-     "t1": null
-    },
-    {
-     "duracao_min": 0.0,
      "entrada": 0.018611,
      "fills": 1,
      "lado": "short",
@@ -943,6 +927,22 @@
      "saida": 0.0,
      "t0": 1798248532018,
      "t1": null
+    },
+    {
+     "duracao_min": 0.0,
+     "entrada": 0.001556,
+     "fills": 1,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "FOGO",
+     "nocional": 1998.19,
+     "ordens_entrada": 1,
+     "parcial": false,
+     "resultado": -0.82,
+     "retorno": -0.00041,
+     "saida": 0.0,
+     "t0": 1798274559912,
+     "t1": null
     }
    ],
    "antes": {
@@ -976,11 +976,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 3,
-     "configurada_mediana": 3,
+     "configurada_mediana": 3.0,
      "exposicao_max": 6.82,
      "exposicao_mediana": 3.0,
      "exposicao_p90": 3.3,
-     "fotos": 1452,
+     "fotos": 1453,
      "posicionado": 1.0
     },
     "conta_ref": 49419.14,
@@ -1537,7 +1537,7 @@
    "nota": 38.31,
    "operador": {
     "nota": 46,
-    "ordens": 2535,
+    "ordens": 2536,
     "ordens_por_dia": 17.8,
     "rotulo": "Indefinido",
     "sinais": [
@@ -1828,7 +1828,7 @@
      "t1": 1798195215393
     }
    ],
-   "saldo": 8468.71,
+   "saldo": 9564.04,
    "situacao": "observando"
   },
   {
@@ -1885,7 +1885,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 1452,
+     "fotos": 1453,
      "posicionado": 0.0
     },
     "conta_ref": 41195.4,
@@ -2749,14 +2749,14 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 20.0,
+     "configurada_mediana": 20,
      "exposicao_max": 25.98,
-     "exposicao_mediana": 11.1,
+     "exposicao_mediana": 11.09,
      "exposicao_p90": 13.84,
-     "fotos": 334,
+     "fotos": 335,
      "posicionado": 0.997
     },
-    "conta_ref": 158435.87,
+    "conta_ref": 158463.5,
     "dia0": "2026-12-05",
     "giro_dia": 6592446.84,
     "n": 102,
@@ -3087,7 +3087,7 @@
    "dias_faltam": 48.2,
    "dias_observada": 11.8,
    "estilo": {
-    "alavancagem_mediana": 11.1,
+    "alavancagem_mediana": 11.09,
     "dias_semana": [
      26,
      15,
@@ -3476,7 +3476,7 @@
      "t1": 1798110010826
     }
    ],
-   "saldo": 215384.52,
+   "saldo": 216591.39,
    "situacao": "observando"
   },
   {
@@ -3565,7 +3565,7 @@
      "exposicao_max": 11.71,
      "exposicao_mediana": 5.05,
      "exposicao_p90": 9.58,
-     "fotos": 1454,
+     "fotos": 1455,
      "posicionado": 0.429
     },
     "conta_ref": 32172.4,
@@ -4468,7 +4468,7 @@
      "exposicao_max": 8.38,
      "exposicao_mediana": 7.98,
      "exposicao_p90": 8.1,
-     "fotos": 532,
+     "fotos": 533,
      "posicionado": 0.949
     },
     "conta_ref": 210710.99,
@@ -5278,7 +5278,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 1456,
+     "fotos": 1457,
      "posicionado": 0.0
     },
     "conta_ref": 57964.76,
@@ -6171,11 +6171,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 5,
-     "configurada_mediana": 5,
+     "configurada_mediana": 5.0,
      "exposicao_max": 11.71,
      "exposicao_mediana": 4.56,
-     "exposicao_p90": 8.19,
-     "fotos": 532,
+     "exposicao_p90": 8.2,
+     "fotos": 533,
      "posicionado": 1.0
     },
     "conta_ref": 25875.51,
@@ -6980,7 +6980,7 @@
      "t1": 1797953399522
     }
    ],
-   "saldo": 8551.52,
+   "saldo": 8589.95,
    "situacao": "observando"
   },
   {
@@ -7049,11 +7049,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40.0,
+     "configurada_mediana": 40,
      "exposicao_max": 40.13,
      "exposicao_mediana": 10.22,
-     "exposicao_p90": 15.37,
-     "fotos": 1300,
+     "exposicao_p90": 15.35,
+     "fotos": 1301,
      "posicionado": 1.0
     },
     "conta_ref": 26700.32,
@@ -7863,7 +7863,7 @@
      "t1": 1798078593943
     }
    ],
-   "saldo": 30474.36,
+   "saldo": 31078.86,
    "situacao": "observando"
   },
   {
@@ -7964,11 +7964,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 10.0,
+     "configurada_mediana": 10,
      "exposicao_max": 27.58,
      "exposicao_mediana": 9.55,
      "exposicao_p90": 13.1,
-     "fotos": 915,
+     "fotos": 916,
      "posicionado": 1.0
     },
     "conta_ref": 596162.69,
@@ -8809,7 +8809,7 @@
      "t1": 1798054772218
     }
    ],
-   "saldo": 10861.41,
+   "saldo": 10870.78,
    "situacao": "observando"
   },
   {
@@ -8878,11 +8878,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 5,
-     "configurada_mediana": 3,
+     "configurada_mediana": 3.0,
      "exposicao_max": 3.4,
      "exposicao_mediana": 2.32,
      "exposicao_p90": 2.88,
-     "fotos": 1111,
+     "fotos": 1112,
      "posicionado": 0.885
     },
     "conta_ref": 339346.32,
@@ -9693,7 +9693,7 @@
      "t1": 1796373319880
     }
    ],
-   "saldo": 169465.78,
+   "saldo": 168835.78,
    "situacao": "observando"
   },
   {
@@ -9814,7 +9814,7 @@
      "exposicao_max": 8.9,
      "exposicao_mediana": 4.38,
      "exposicao_p90": 5.26,
-     "fotos": 717,
+     "fotos": 718,
      "posicionado": 1.0
     },
     "conta_ref": 105462.52,
@@ -10487,7 +10487,7 @@
      "t1": 1796304144286
     }
    ],
-   "saldo": 139623.35,
+   "saldo": 140150.67,
    "situacao": "observando"
   },
   {
@@ -10604,11 +10604,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 10,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 22.82,
      "exposicao_mediana": 10.02,
      "exposicao_p90": 14.55,
-     "fotos": 334,
+     "fotos": 335,
      "posicionado": 0.982
     },
     "conta_ref": 437522.7,
@@ -11424,7 +11424,7 @@
      "t1": 1798159583848
     }
    ],
-   "saldo": 42260.99,
+   "saldo": 42460.99,
    "situacao": "observando"
   },
   {
@@ -11541,11 +11541,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 20.0,
+     "configurada_mediana": 20,
      "exposicao_max": 15.54,
      "exposicao_mediana": 9.74,
      "exposicao_p90": 12.29,
-     "fotos": 532,
+     "fotos": 533,
      "posicionado": 1.0
     },
     "conta_ref": 12856973.79,
@@ -12317,7 +12317,7 @@
      "t1": 1797946173319
     }
    ],
-   "saldo": 2895745.01,
+   "saldo": 2911711.85,
    "situacao": "observando"
   },
   {
@@ -12370,11 +12370,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40.0,
+     "configurada_mediana": 40,
      "exposicao_max": 23.43,
-     "exposicao_mediana": 10.52,
+     "exposicao_mediana": 10.76,
      "exposicao_p90": 18.1,
-     "fotos": 334,
+     "fotos": 335,
      "posicionado": 1.0
     },
     "conta_ref": 31097.64,
@@ -12784,7 +12784,7 @@
    "dias_faltam": 48.2,
    "dias_observada": 11.8,
    "estilo": {
-    "alavancagem_mediana": 10.52,
+    "alavancagem_mediana": 10.76,
     "dias_semana": [
      7,
      23,
@@ -13193,7 +13193,7 @@
      "t1": 1797942929925
     }
    ],
-   "saldo": 6821.18,
+   "saldo": 6871.18,
    "situacao": "observando"
   },
   {
@@ -13233,7 +13233,7 @@
      "exposicao_max": 4.26,
      "exposicao_mediana": 4.26,
      "exposicao_p90": 4.26,
-     "fotos": 334,
+     "fotos": 335,
      "posicionado": 1.0
     },
     "conta_ref": 39290.01,
@@ -14001,8 +14001,8 @@
      "configurada_mediana": 10,
      "exposicao_max": 16.47,
      "exposicao_mediana": 9.82,
-     "exposicao_p90": 12.41,
-     "fotos": 135,
+     "exposicao_p90": 12.44,
+     "fotos": 136,
      "posicionado": 1.0
     },
     "conta_ref": 1352271.97,
@@ -14673,7 +14673,7 @@
      "t1": 1797530110133
     }
    ],
-   "saldo": 219786.02,
+   "saldo": 216927.62,
    "situacao": "observando"
   },
   {
@@ -14742,11 +14742,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 20.0,
+     "configurada_mediana": 20,
      "exposicao_max": 13.68,
      "exposicao_mediana": 10.03,
      "exposicao_p90": 11.74,
-     "fotos": 135,
+     "fotos": 136,
      "posicionado": 1.0
     },
     "conta_ref": 266623.28,
@@ -15516,7 +15516,7 @@
      "t1": 1798151220690
     }
    ],
-   "saldo": 41370.23,
+   "saldo": 41570.23,
    "situacao": "observando"
   },
   {
@@ -15589,7 +15589,7 @@
      "exposicao_max": 11.92,
      "exposicao_mediana": 10.37,
      "exposicao_p90": 10.8,
-     "fotos": 532,
+     "fotos": 533,
      "posicionado": 0.99
     },
     "conta_ref": 7444554.55,
@@ -16370,10 +16370,10 @@
      "exposicao_max": 2.96,
      "exposicao_mediana": 1.32,
      "exposicao_p90": 1.79,
-     "fotos": 915,
+     "fotos": 916,
      "posicionado": 1.0
     },
-    "conta_ref": 145346.28,
+    "conta_ref": 145344.6,
     "dia0": "2026-09-19",
     "giro_dia": 76884.72,
     "n": 46,
@@ -17114,7 +17114,7 @@
      "t1": 1794417819928
     }
    ],
-   "saldo": 140896.33,
+   "saldo": 141025.49,
    "situacao": "observando"
   },
   {
@@ -17154,7 +17154,7 @@
      "exposicao_max": 14.77,
      "exposicao_mediana": 9.99,
      "exposicao_p90": 11.88,
-     "fotos": 135,
+     "fotos": 136,
      "posicionado": 1.0
     },
     "conta_ref": 25558.58,
@@ -17975,7 +17975,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 135,
+     "fotos": 136,
      "posicionado": null
     },
     "conta_ref": 13202.84,
@@ -18854,11 +18854,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 10.0,
+     "configurada_mediana": 10,
      "exposicao_max": 17.71,
-     "exposicao_mediana": 7.11,
+     "exposicao_mediana": 7.09,
      "exposicao_p90": 11.15,
-     "fotos": 1455,
+     "fotos": 1456,
      "posicionado": 0.807
     },
     "conta_ref": 566588.08,
@@ -19306,7 +19306,7 @@
    "dias_faltam": 6.6,
    "dias_observada": 53.4,
    "estilo": {
-    "alavancagem_mediana": 7.11,
+    "alavancagem_mediana": 7.09,
     "dias_semana": [
      8,
      14,
@@ -19716,7 +19716,7 @@
      "t1": 1796299585829
     }
    ],
-   "saldo": 170182.83,
+   "saldo": 170111.31,
    "situacao": "observando"
   },
   {
@@ -19801,12 +19801,12 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 10.0,
+     "configurada_mediana": 10,
      "exposicao_max": 15.9,
      "exposicao_mediana": 9.39,
      "exposicao_p90": 10.89,
-     "fotos": 717,
-     "posicionado": 0.735
+     "fotos": 718,
+     "posicionado": 0.736
     },
     "conta_ref": 178468.79,
     "dia0": "2026-09-01",
@@ -20643,7 +20643,7 @@
      "t1": 1796901220630
     }
    ],
-   "saldo": 147.64,
+   "saldo": 146.85,
    "situacao": "observando"
   },
   {
@@ -20764,7 +20764,7 @@
      "exposicao_max": 8.19,
      "exposicao_mediana": 5.38,
      "exposicao_p90": 8.08,
-     "fotos": 1111,
+     "fotos": 1112,
      "posicionado": 1.0
     },
     "conta_ref": 101188.94,
@@ -30728,7 +30728,7 @@
      1.0,
      0.000532,
      0.001419,
-     7.11
+     7.09
     ],
     "0x2f14b03adbbc6d235cbbe21118a2487413ff6c93": [
      0.0,
@@ -30792,7 +30792,7 @@
      0.964,
      0.002514,
      0.005253,
-     10.52
+     10.76
     ],
     "0x6ec3ffb07f94b0716f376e7c8b01f01db82586db": [
      0.0,
@@ -30878,9 +30878,9 @@
      0.0,
      1.0,
      0.921,
-     0.053094,
-     0.094703,
-     11.1
+     0.053085,
+     0.094687,
+     11.09
     ],
     "0xecfad11e1ded4d2f0b1bbb26284d78b999baa0a8": [
      0.0,
@@ -30930,7 +30930,7 @@
      1.0,
      0.000532,
      0.001419,
-     7.11
+     7.09
     ],
     "0x2f14b03adbbc6d235cbbe21118a2487413ff6c93": [
      0.0,
@@ -30994,7 +30994,7 @@
      0.964,
      0.002514,
      0.005253,
-     10.52
+     10.76
     ],
     "0x6ec3ffb07f94b0716f376e7c8b01f01db82586db": [
      0.0,
@@ -31080,9 +31080,9 @@
      0.0,
      1.0,
      0.921,
-     0.053094,
-     0.094703,
-     11.1
+     0.053085,
+     0.094687,
+     11.09
     ],
     "0xecfad11e1ded4d2f0b1bbb26284d78b999baa0a8": [
      0.0,
@@ -31132,8 +31132,8 @@
  ],
  "descartadas": 54,
  "fila": 0,
- "gerado": 1798274404405,
- "gerado_txt": "2026-12-26 08:40 UTC",
+ "gerado": 1798274643909,
+ "gerado_txt": "2026-12-26 08:44 UTC",
  "nomes": {
   "habilidade": "Habilidade provável",
   "observando": "Em observação",
@@ -31160,12 +31160,12 @@
  },
  "ultima_coleta": {
   "carteiras": 25,
-  "em": 1798274395867,
+  "em": 1798274637582,
   "erros": 0,
   "fila": 0,
-  "fills_novos": 14,
+  "fills_novos": 1,
   "minutos": 0.1,
-  "peso_gasto": 552
+  "peso_gasto": 551
  },
  "ultimo_filtro": {
   "cortes": {

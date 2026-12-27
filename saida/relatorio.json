@@ -71,7 +71,7 @@
      "exposicao_max": 0.34,
      "exposicao_mediana": 0.0,
      "exposicao_p90": 0.27,
-     "fotos": 1483,
+     "fotos": 1484,
      "posicionado": 0.011
     },
     "conta_ref": 18497.92,
@@ -915,22 +915,6 @@
     },
     {
      "duracao_min": 0.0,
-     "entrada": 0.195767,
-     "fills": 2,
-     "lado": "short",
-     "liquidada": false,
-     "moeda": "INIT",
-     "nocional": 3975.25,
-     "ordens_entrada": 2,
-     "parcial": false,
-     "resultado": -1.63,
-     "retorno": -0.00041,
-     "saida": 0.0,
-     "t0": 1798302737910,
-     "t1": null
-    },
-    {
-     "duracao_min": 0.0,
      "entrada": 0.004786,
      "fills": 2,
      "lado": "short",
@@ -943,6 +927,22 @@
      "retorno": -0.00041,
      "saida": 0.0,
      "t0": 1798331857144,
+     "t1": null
+    },
+    {
+     "duracao_min": 0.0,
+     "entrada": 0.052789,
+     "fills": 1,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "CASHCAT",
+     "nocional": 1996.2,
+     "ordens_entrada": 1,
+     "parcial": false,
+     "resultado": -0.82,
+     "retorno": -0.00041,
+     "saida": 0.0,
+     "t0": 1798366008425,
      "t1": null
     }
    ],
@@ -977,17 +977,17 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 3,
-     "configurada_mediana": 3,
+     "configurada_mediana": 3.0,
      "exposicao_max": 6.82,
      "exposicao_mediana": 3.0,
      "exposicao_p90": 3.31,
-     "fotos": 1483,
+     "fotos": 1484,
      "posicionado": 1.0
     },
     "conta_ref": 49419.14,
     "dia0": "2026-08-22",
-    "giro_dia": 20480.32,
-    "n": 1153,
+    "giro_dia": 20418.08,
+    "n": 1154,
     "pnl_dia": [
      1651.43,
      657.16,
@@ -1116,36 +1116,36 @@
      372.58,
      94.69,
      386.22,
-     0.0
+     -960.01
     ],
     "por_atraso": {
      "120": {
-      "n": 1112,
-      "resultado": 49139.96
+      "n": 1113,
+      "resultado": 48179.96
      },
      "30": {
-      "n": 1146,
-      "resultado": 50910.8
+      "n": 1147,
+      "resultado": 49950.8
      },
      "300": {
-      "n": 1051,
-      "resultado": 46510.8
+      "n": 1052,
+      "resultado": 45550.8
      },
      "5": {
-      "n": 1152,
-      "resultado": 51125.06
+      "n": 1153,
+      "resultado": 50165.06
      },
      "60": {
-      "n": 1139,
-      "resultado": 50676.56
+      "n": 1140,
+      "resultado": 49716.55
      },
      "600": {
-      "n": 956,
-      "resultado": 42550.98
+      "n": 957,
+      "resultado": 41590.97
      }
     },
-    "taxa_lado": 0.000401,
-    "total": 51124.4
+    "taxa_lado": 0.000402,
+    "total": 50164.39
    },
    "copiavel": {
     "motivo": "",
@@ -1189,8 +1189,8 @@
      5927.54
     ],
     [
-     1788713325716,
-     6457.47
+     1788767808942,
+     6467.18
     ],
     [
      1788962482065,
@@ -1205,8 +1205,8 @@
      8951.11
     ],
     [
-     1789292984845,
-     9777.98
+     1789298051148,
+     9837.81
     ],
     [
      1789388065029,
@@ -1225,8 +1225,8 @@
      12514.11
     ],
     [
-     1790006433025,
-     13308.18
+     1790008218227,
+     13342.9
     ],
     [
      1790307519075,
@@ -1241,12 +1241,12 @@
      15904.47
     ],
     [
-     1791784099330,
-     16830.23
+     1791803264993,
+     16832.94
     ],
     [
-     1792083692590,
-     18526.9
+     1792083697480,
+     18719.85
     ],
     [
      1792496178964,
@@ -1257,12 +1257,12 @@
      19658.27
     ],
     [
-     1792934131501,
-     20313.52
+     1792956808770,
+     20357.56
     ],
     [
-     1793118173878,
-     20944.77
+     1793131795930,
+     20963.1
     ],
     [
      1793291625992,
@@ -1273,16 +1273,16 @@
      22590.94
     ],
     [
-     1793534608010,
-     23205.4
+     1793535627614,
+     23238.47
     ],
     [
-     1793762069796,
-     23929.56
+     1793764327809,
+     23968.07
     ],
     [
-     1793889627992,
-     24597.21
+     1793890400616,
+     24628.26
     ],
     [
      1794168075777,
@@ -1293,12 +1293,12 @@
      25982.71
     ],
     [
-     1794408560894,
-     27207.49
+     1794410492285,
+     27279.32
     ],
     [
-     1794582159794,
-     28070.18
+     1794582762761,
+     28074.16
     ],
     [
      1794845195471,
@@ -1309,113 +1309,113 @@
      30382.34
     ],
     [
-     1795106581961,
-     31136.53
+     1795106830921,
+     31179.64
     ],
     [
-     1795357049601,
-     31772.75
+     1795360570933,
+     31820.93
     ],
     [
-     1795461427904,
-     32883.99
+     1795462226436,
+     32906.33
     ],
     [
      1795612349771,
      33951.79
     ],
     [
-     1795766660728,
-     34937.05
+     1795770503863,
+     34965.84
     ],
     [
-     1795954875510,
-     35767.69
+     1795957777275,
+     35804.07
     ],
     [
-     1796042058288,
-     36481.94
+     1796045721831,
+     36517.2
     ],
     [
-     1796205832946,
-     37269.96
+     1796208479096,
+     37622.86
     ],
     [
      1796359768852,
      38715.33
     ],
     [
-     1796476422629,
-     39461.64
+     1796476747423,
+     39462.18
     ],
     [
-     1796641605676,
-     40421.83
+     1796643456876,
+     40452.78
     ],
     [
-     1796848002506,
-     41084.31
+     1796848907310,
+     41155.87
     ],
     [
      1796976592206,
      42414.78
     ],
     [
-     1797085342103,
-     43129.26
+     1797087019778,
+     43160.52
     ],
     [
-     1797164879876,
-     44183.53
+     1797165715668,
+     44206.29
     ],
     [
-     1797263568267,
-     45209.94
+     1797265481233,
+     45237.52
     ],
     [
-     1797354325437,
-     46042.19
+     1797356178575,
+     46072.68
     ],
     [
-     1797517590207,
-     46990.09
+     1797518987004,
+     46997.05
     ],
     [
-     1797871023961,
-     47919.52
+     1797873828799,
+     47953.84
     ],
     [
-     1797945344059,
-     49141.51
+     1797947777638,
+     49168.38
     ],
     [
-     1798318970247,
-     51124.4
+     1798369148465,
+     50164.39
     ]
    ],
    "depois": {
-    "acerto": 0.993,
-    "dias": 53.2,
-    "duracao_mediana_min": 68.3,
-    "fator_lucro": 478.83,
+    "acerto": 0.991,
+    "dias": 53.8,
+    "duracao_mediana_min": 68.4,
+    "fator_lucro": 27.0,
     "ganho_medio": 49.32,
     "liquidacoes": 0,
     "maker": 0.057,
-    "metade1": 13037.97,
-    "metade2": 14376.9,
-    "n": 561,
+    "metade1": 13084.51,
+    "metade2": 13370.36,
+    "n": 562,
     "p": 0.0002,
-    "perda_media": -14.34,
-    "peso_top5": 0.23,
-    "por_dia": 10.54,
-    "queda_max": 53.01,
-    "resultado": 27414.88,
-    "retorno_medio": 0.02505,
-    "sem_melhor": 26753.51,
+    "perda_media": -203.48,
+    "peso_top5": 0.24,
+    "por_dia": 10.45,
+    "queda_max": 960.01,
+    "resultado": 26454.87,
+    "retorno_medio": 0.02458,
+    "sem_melhor": 25793.5,
     "semanas": 9,
-    "semanas_positivas": 1.0,
-    "t": 18.32,
-    "taxas": 1003.39
+    "semanas_positivas": 0.889,
+    "t": 17.0,
+    "taxas": 1007.04
    },
    "desde": "2026-11-03",
    "dias_faltam": 6.2,
@@ -1428,13 +1428,13 @@
      153,
      180,
      187,
-     177,
+     178,
      146
     ],
     "duracao_min": {
-     "mediana": 57.3,
+     "mediana": 57.4,
      "p25": 17.3,
-     "p75": 218.6
+     "p75": 219.2
     },
     "horas_brt": [
      9,
@@ -1450,7 +1450,7 @@
      85,
      91,
      69,
-     76,
+     77,
      73,
      71,
      59,
@@ -1466,7 +1466,7 @@
     "moedas": [
      [
       "INIT",
-      112
+      113
      ],
      [
       "USELESS",
@@ -1493,36 +1493,36 @@
     "pistas": [
      "quase só vende (short)"
     ],
-    "preco_medio": 0.105,
+    "preco_medio": 0.106,
     "saida_ganho_limitada": 0.052,
     "saida_perda_a_mercado": 1.0,
-    "tamanho_medio": 2249.74,
-    "tamanho_variacao": 0.617,
+    "tamanho_medio": 2251.23,
+    "tamanho_variacao": 0.616,
     "tamanho_x_saldo": 0.04
    },
    "geral": {
-    "acerto": 0.976,
-    "dias": 126.7,
-    "duracao_mediana_min": 57.3,
-    "fator_lucro": 26.05,
+    "acerto": 0.975,
+    "dias": 127.2,
+    "duracao_mediana_min": 57.4,
+    "fator_lucro": 17.72,
     "ganho_medio": 47.26,
     "liquidacoes": 1,
     "maker": 0.053,
-    "metade1": 23177.12,
-    "metade2": 27947.28,
-    "n": 1153,
+    "metade1": 23205.4,
+    "metade2": 26958.99,
+    "n": 1154,
     "p": 0.0002,
-    "perda_media": -72.88,
-    "peso_top5": 0.23,
-    "por_dia": 9.1,
-    "queda_max": 833.98,
-    "resultado": 51124.4,
-    "retorno_medio": 0.02327,
-    "sem_melhor": 50223.92,
+    "perda_media": -103.47,
+    "peso_top5": 0.24,
+    "por_dia": 9.07,
+    "queda_max": 960.01,
+    "resultado": 50164.39,
+    "retorno_medio": 0.02304,
+    "sem_melhor": 49263.92,
     "semanas": 19,
-    "semanas_positivas": 1.0,
-    "t": 20.2,
-    "taxas": 2082.71
+    "semanas_positivas": 0.947,
+    "t": 19.63,
+    "taxas": 2086.36
    },
    "motivo": "lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar",
    "na_entrada": {
@@ -1536,10 +1536,10 @@
     "week_pnl": 2892.6469,
     "week_roi": 0.7214
    },
-   "nota": 38.52,
+   "nota": 36.63,
    "operador": {
     "nota": 46,
-    "ordens": 2549,
+    "ordens": 2551,
     "ordens_por_dia": 17.8,
     "rotulo": "Indefinido",
     "sinais": [
@@ -1589,22 +1589,6 @@
    },
    "q": 0.0005,
    "recentes": [
-    {
-     "duracao_min": 26.0,
-     "entrada": 0.005439,
-     "fills": 2,
-     "lado": "short",
-     "liquidada": false,
-     "moeda": "BABY",
-     "nocional": 1998.52,
-     "ordens_entrada": 1,
-     "parcial": false,
-     "resultado": 42.24,
-     "retorno": 0.02114,
-     "saida": 0.005319,
-     "t0": 1798122017397,
-     "t1": 1798123580373
-    },
     {
      "duracao_min": 27.5,
      "entrada": 0.003852,
@@ -1828,9 +1812,25 @@
      "saida": 0.008935,
      "t0": 1798315405795,
      "t1": 1798318970247
+    },
+    {
+     "duracao_min": 1106.8,
+     "entrada": 0.195767,
+     "fills": 3,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "INIT",
+     "nocional": 3975.25,
+     "ordens_entrada": 2,
+     "parcial": false,
+     "resultado": -960.01,
+     "retorno": -0.2415,
+     "saida": 0.242864,
+     "t0": 1798302737910,
+     "t1": 1798369148465
     }
    ],
-   "saldo": 7743.32,
+   "saldo": 7878.95,
    "situacao": "observando"
   },
   {
@@ -1887,13 +1887,13 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 1483,
+     "fotos": 1484,
      "posicionado": 0.0
     },
     "conta_ref": 41195.4,
     "dia0": "2026-09-26",
-    "giro_dia": 97759.26,
-    "n": 4107,
+    "giro_dia": 97672.16,
+    "n": 4108,
     "pnl_dia": [
      118.15,
      451.59,
@@ -1987,7 +1987,7 @@
      104.99,
      45.54,
      74.64,
-     0.78
+     1.14
     ],
     "por_atraso": {
      "120": {
@@ -2016,7 +2016,7 @@
      }
     },
     "taxa_lado": 0.000303,
-    "total": 21197.55
+    "total": 21197.91
    },
    "copiavel": {
     "motivo": "segura as posições só 0 min (mediana): o atraso da cópia come o lucro",
@@ -2068,24 +2068,24 @@
      2066.07
     ],
     [
-     1790831655319,
-     2294.73
+     1790831717426,
+     2294.72
     ],
     [
      1790869657601,
      2424.46
     ],
     [
-     1790923058405,
-     2618.69
+     1790924081550,
+     2618.5
     ],
     [
      1790963124115,
      2700.01
     ],
     [
-     1791005958200,
-     2835.43
+     1791008266410,
+     2842.93
     ],
     [
      1791063349704,
@@ -2112,156 +2112,156 @@
      4319.95
     ],
     [
-     1791435610129,
-     4644.87
+     1791435694805,
+     4645.11
     ],
     [
      1791474727320,
      5054.41
     ],
     [
-     1791532997040,
-     5306.83
+     1791533210819,
+     5315.98
     ],
     [
      1791597842325,
      5418.79
     ],
     [
-     1791657802351,
-     5700.97
+     1791657828223,
+     5744.96
     ],
     [
      1791732832139,
      5946.14
     ],
     [
-     1791781154307,
-     6109.28
+     1791781301084,
+     6109.97
     ],
     [
      1791822021857,
      6278.25
     ],
     [
-     1791889738326,
-     6330.02
+     1791890928643,
+     6329.45
     ],
     [
-     1791969409643,
-     6649.7
+     1791969715446,
+     6650.03
     ],
     [
      1792064614140,
      7391.56
     ],
     [
-     1792114500604,
-     9719.91
+     1792115122353,
+     9719.78
     ],
     [
      1792242676415,
      10313.38
     ],
     [
-     1792393143219,
-     10803.79
+     1792393220023,
+     10803.94
     ],
     [
      1792575212964,
      11069.74
     ],
     [
-     1792725497754,
-     11418.91
+     1792731956484,
+     11420.52
     ],
     [
      1792846822838,
      11364.68
     ],
     [
-     1792985209466,
-     11460.46
+     1792985589807,
+     11461.64
     ],
     [
      1793136054287,
      12046.48
     ],
     [
-     1793225830581,
-     12233.79
+     1793229216118,
+     12233.54
     ],
     [
-     1793344773123,
-     12400.09
+     1793353525307,
+     12454.24
     ],
     [
-     1793804105063,
-     12615.24
+     1793814603917,
+     12615.62
     ],
     [
-     1794283699502,
-     13779.03
+     1794287232350,
+     13786.98
     ],
     [
-     1794717263720,
-     15517.75
+     1794717433781,
+     15523.08
     ],
     [
-     1795078626821,
-     16200.73
+     1795083200521,
+     16194.26
     ],
     [
      1795435214211,
      17077.84
     ],
     [
-     1795705644676,
-     17855.15
+     1795706775596,
+     17865.95
     ],
     [
      1795949917361,
      18029.13
     ],
     [
-     1796209920986,
-     18632.83
+     1796209949960,
+     18660.89
     ],
     [
-     1796353625681,
-     19101.5
+     1796359010428,
+     19101.59
     ],
     [
-     1796459597652,
-     18909.75
+     1796460293785,
+     18916.3
     ],
     [
-     1796623095557,
-     19103.74
+     1796626030247,
+     19103.55
     ],
     [
-     1796699956720,
-     19579.76
+     1796700405056,
+     19580.12
     ],
     [
-     1796846520678,
-     19751.52
+     1796849703296,
+     19752.5
     ],
     [
-     1797243662255,
-     19742.31
+     1797257773215,
+     19737.74
     ],
     [
-     1797474989749,
-     20157.02
+     1797475374255,
+     20154.58
     ],
     [
-     1797814813373,
-     20354.53
+     1797814862831,
+     20359.0
     ],
     [
-     1798361589058,
-     21197.55
+     1798368811484,
+     21197.91
     ]
    ],
    "depois": {
@@ -2269,24 +2269,24 @@
     "dias": 54.2,
     "duracao_mediana_min": 0.0,
     "fator_lucro": 3.61,
-    "ganho_medio": 13.35,
+    "ganho_medio": 13.34,
     "liquidacoes": 0,
     "maker": 0.0,
-    "metade1": 6655.83,
-    "metade2": 1950.26,
-    "n": 1179,
+    "metade1": 6656.31,
+    "metade2": 1950.14,
+    "n": 1180,
     "p": 0.0002,
     "perda_media": -11.51,
     "peso_top5": 0.82,
-    "por_dia": 21.77,
+    "por_dia": 21.76,
     "queda_max": 419.31,
-    "resultado": 8606.09,
-    "retorno_medio": 0.00314,
-    "sem_melhor": 8120.13,
+    "resultado": 8606.46,
+    "retorno_medio": 0.00313,
+    "sem_melhor": 8120.49,
     "semanas": 9,
     "semanas_positivas": 1.0,
     "t": 9.25,
-    "taxas": 1916.12
+    "taxas": 1916.3
    },
    "desde": "2026-11-02",
    "dias_faltam": 5.5,
@@ -2300,7 +2300,7 @@
      584,
      483,
      529,
-     644
+     645
     ],
     "duracao_min": {
      "mediana": 0.0,
@@ -2315,7 +2315,7 @@
      153,
      198,
      187,
-     167,
+     168,
      164,
      193,
      210,
@@ -2365,33 +2365,33 @@
     "preco_medio": 0.004,
     "saida_ganho_limitada": 0.0,
     "saida_perda_a_mercado": 0.999,
-    "tamanho_medio": 2174.02,
+    "tamanho_medio": 2173.54,
     "tamanho_variacao": 1.816,
     "tamanho_x_saldo": 0.0
    },
    "geral": {
     "acerto": 0.808,
-    "dias": 91.3,
+    "dias": 91.4,
     "duracao_mediana_min": 0.0,
     "fator_lucro": 4.74,
     "ganho_medio": 8.1,
     "liquidacoes": 1,
     "maker": 0.0,
-    "metade1": 6328.2,
-    "metade2": 14869.35,
-    "n": 4107,
+    "metade1": 6330.02,
+    "metade2": 14867.89,
+    "n": 4108,
     "p": 0.0002,
     "perda_media": -7.17,
     "peso_top5": 0.84,
-    "por_dia": 44.97,
+    "por_dia": 44.94,
     "queda_max": 419.31,
-    "resultado": 21197.55,
+    "resultado": 21197.91,
     "retorno_medio": 0.00241,
-    "sem_melhor": 20261.04,
+    "sem_melhor": 20261.4,
     "semanas": 14,
     "semanas_positivas": 1.0,
     "t": 19.35,
-    "taxas": 5408.82
+    "taxas": 5409.0
    },
    "motivo": "lucro consistente (q = menos de 0,001) e continuou ganhando depois que entrou no radar",
    "na_entrada": {
@@ -2408,8 +2408,8 @@
    "nota": 28.6,
    "operador": {
     "nota": 97,
-    "ordens": 14822,
-    "ordens_por_dia": 162.3,
+    "ordens": 14825,
+    "ordens_por_dia": 162.2,
     "rotulo": "Robô provável",
     "sinais": [
      {
@@ -2458,22 +2458,6 @@
    },
    "q": 0.0005,
    "recentes": [
-    {
-     "duracao_min": 0.0,
-     "entrada": 0.005255,
-     "fills": 3,
-     "lado": "short",
-     "liquidada": false,
-     "moeda": "BIGTIME",
-     "nocional": 1322.11,
-     "ordens_entrada": 2,
-     "parcial": false,
-     "resultado": -4.91,
-     "retorno": -0.00371,
-     "saida": 0.005269,
-     "t0": 1798336773252,
-     "t1": 1798336775959
-    },
     {
      "duracao_min": 0.0,
      "entrada": 0.005224,
@@ -2697,9 +2681,25 @@
      "saida": 0.024674,
      "t0": 1798361588249,
      "t1": 1798361589058
+    },
+    {
+     "duracao_min": 0.0,
+     "entrada": 0.0703,
+     "fills": 3,
+     "lado": "short",
+     "liquidada": false,
+     "moeda": "IO",
+     "nocional": 209.33,
+     "ordens_entrada": 1,
+     "parcial": false,
+     "resultado": 0.36,
+     "retorno": 0.00172,
+     "saida": 0.070119,
+     "t0": 1798368810608,
+     "t1": 1798368811484
     }
    ],
-   "saldo": 1150.18,
+   "saldo": 1150.54,
    "situacao": "observando"
   },
   {
@@ -2752,14 +2752,14 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 20,
+     "configurada_mediana": 20.0,
      "exposicao_max": 25.98,
-     "exposicao_mediana": 11.2,
+     "exposicao_mediana": 11.22,
      "exposicao_p90": 13.68,
-     "fotos": 365,
+     "fotos": 366,
      "posicionado": 0.997
     },
-    "conta_ref": 166528.29,
+    "conta_ref": 166831.56,
     "dia0": "2026-12-05",
     "giro_dia": 6592446.84,
     "n": 102,
@@ -3088,10 +3088,10 @@
     "taxas": 10421.41
    },
    "desde": "2026-12-14",
-   "dias_faltam": 47.2,
-   "dias_observada": 12.8,
+   "dias_faltam": 47.1,
+   "dias_observada": 12.9,
    "estilo": {
-    "alavancagem_mediana": 11.2,
+    "alavancagem_mediana": 11.22,
     "dias_semana": [
      26,
      15,
@@ -3480,7 +3480,7 @@
      "t1": 1798110010826
     }
    ],
-   "saldo": 187982.94,
+   "saldo": 179323.54,
    "situacao": "observando"
   },
   {
@@ -3569,7 +3569,7 @@
      "exposicao_max": 11.71,
      "exposicao_mediana": 5.05,
      "exposicao_p90": 9.58,
-     "fotos": 1485,
+     "fotos": 1486,
      "posicionado": 0.429
     },
     "conta_ref": 32172.4,
@@ -4473,7 +4473,7 @@
      "exposicao_max": 8.38,
      "exposicao_mediana": 7.98,
      "exposicao_p90": 8.1,
-     "fotos": 563,
+     "fotos": 564,
      "posicionado": 0.949
     },
     "conta_ref": 210710.99,
@@ -5284,7 +5284,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 1487,
+     "fotos": 1488,
      "posicionado": 0.0
     },
     "conta_ref": 57964.76,
@@ -6178,11 +6178,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 5,
-     "configurada_mediana": 5.0,
+     "configurada_mediana": 5,
      "exposicao_max": 11.71,
-     "exposicao_mediana": 4.61,
+     "exposicao_mediana": 4.62,
      "exposicao_p90": 9.13,
-     "fotos": 563,
+     "fotos": 564,
      "posicionado": 1.0
     },
     "conta_ref": 25875.51,
@@ -6594,7 +6594,7 @@
    "dias_faltam": 40.2,
    "dias_observada": 19.8,
    "estilo": {
-    "alavancagem_mediana": 4.61,
+    "alavancagem_mediana": 4.62,
     "dias_semana": [
      11,
      9,
@@ -6988,7 +6988,7 @@
      "t1": 1797953399522
     }
    ],
-   "saldo": 8678.86,
+   "saldo": 8403.09,
    "situacao": "observando"
   },
   {
@@ -7057,11 +7057,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40,
+     "configurada_mediana": 40.0,
      "exposicao_max": 40.13,
      "exposicao_mediana": 10.21,
      "exposicao_p90": 15.15,
-     "fotos": 1331,
+     "fotos": 1332,
      "posicionado": 1.0
     },
     "conta_ref": 26700.32,
@@ -7872,7 +7872,7 @@
      "t1": 1798078593943
     }
    ],
-   "saldo": 23574.11,
+   "saldo": 23862.12,
    "situacao": "observando"
   },
   {
@@ -7973,11 +7973,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 27.58,
      "exposicao_mediana": 9.46,
-     "exposicao_p90": 12.97,
-     "fotos": 946,
+     "exposicao_p90": 12.93,
+     "fotos": 947,
      "posicionado": 1.0
     },
     "conta_ref": 596162.69,
@@ -8406,8 +8406,8 @@
     "taxas": 969.84
    },
    "desde": "2026-11-23",
-   "dias_faltam": 26.2,
-   "dias_observada": 33.8,
+   "dias_faltam": 26.1,
+   "dias_observada": 33.9,
    "estilo": {
     "alavancagem_mediana": 9.46,
     "dias_semana": [
@@ -8819,7 +8819,7 @@
      "t1": 1798054772218
     }
    ],
-   "saldo": 10968.34,
+   "saldo": 10832.31,
    "situacao": "observando"
   },
   {
@@ -8888,11 +8888,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 5,
-     "configurada_mediana": 3.0,
+     "configurada_mediana": 3,
      "exposicao_max": 3.4,
      "exposicao_mediana": 2.31,
      "exposicao_p90": 2.87,
-     "fotos": 1142,
+     "fotos": 1143,
      "posicionado": 0.888
     },
     "conta_ref": 339346.32,
@@ -9289,8 +9289,8 @@
     "taxas": 1423.27
    },
    "desde": "2026-11-16",
-   "dias_faltam": 19.2,
-   "dias_observada": 40.8,
+   "dias_faltam": 19.1,
+   "dias_observada": 40.9,
    "estilo": {
     "alavancagem_mediana": 2.31,
     "dias_semana": [
@@ -9704,7 +9704,7 @@
      "t1": 1796373319880
     }
    ],
-   "saldo": 167516.2,
+   "saldo": 167428.3,
    "situacao": "observando"
   },
   {
@@ -9825,7 +9825,7 @@
      "exposicao_max": 8.9,
      "exposicao_mediana": 4.38,
      "exposicao_p90": 5.24,
-     "fotos": 748,
+     "fotos": 749,
      "posicionado": 1.0
     },
     "conta_ref": 105462.52,
@@ -10085,8 +10085,8 @@
     "n": 0
    },
    "desde": "2026-11-30",
-   "dias_faltam": 33.2,
-   "dias_observada": 26.8,
+   "dias_faltam": 33.1,
+   "dias_observada": 26.9,
    "estilo": {
     "alavancagem_mediana": 4.38,
     "dias_semana": [
@@ -10499,7 +10499,7 @@
      "t1": 1796304144286
     }
    ],
-   "saldo": 130268.66,
+   "saldo": 128248.16,
    "situacao": "observando"
   },
   {
@@ -10616,11 +10616,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 10,
-     "configurada_mediana": 10.0,
+     "configurada_mediana": 10,
      "exposicao_max": 22.82,
      "exposicao_mediana": 9.9,
      "exposicao_p90": 13.92,
-     "fotos": 365,
+     "fotos": 366,
      "posicionado": 0.984
     },
     "conta_ref": 437522.7,
@@ -11027,8 +11027,8 @@
     "taxas": 545.89
    },
    "desde": "2026-12-14",
-   "dias_faltam": 47.2,
-   "dias_observada": 12.8,
+   "dias_faltam": 47.1,
+   "dias_observada": 12.9,
    "estilo": {
     "alavancagem_mediana": 9.9,
     "dias_semana": [
@@ -11437,7 +11437,7 @@
      "t1": 1798159583848
     }
    ],
-   "saldo": 37720.05,
+   "saldo": 36285.03,
    "situacao": "observando"
   },
   {
@@ -11554,11 +11554,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 20,
+     "configurada_mediana": 20.0,
      "exposicao_max": 15.54,
-     "exposicao_mediana": 9.8,
-     "exposicao_p90": 12.29,
-     "fotos": 563,
+     "exposicao_mediana": 9.81,
+     "exposicao_p90": 12.33,
+     "fotos": 564,
      "posicionado": 1.0
     },
     "conta_ref": 12856973.79,
@@ -11922,7 +11922,7 @@
    "dias_faltam": 40.2,
    "dias_observada": 19.8,
    "estilo": {
-    "alavancagem_mediana": 9.8,
+    "alavancagem_mediana": 9.81,
     "dias_semana": [
      5,
      16,
@@ -12331,7 +12331,7 @@
      "t1": 1797946173319
     }
    ],
-   "saldo": 2741292.64,
+   "saldo": 2661257.7,
    "situacao": "observando"
   },
   {
@@ -12384,11 +12384,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40,
+     "configurada_mediana": 40.0,
      "exposicao_max": 23.43,
-     "exposicao_mediana": 12.57,
-     "exposicao_p90": 17.56,
-     "fotos": 365,
+     "exposicao_mediana": 12.71,
+     "exposicao_p90": 17.86,
+     "fotos": 366,
      "posicionado": 1.0
     },
     "conta_ref": 31097.64,
@@ -12796,10 +12796,10 @@
     "taxas": 53.0
    },
    "desde": "2026-12-14",
-   "dias_faltam": 47.2,
-   "dias_observada": 12.8,
+   "dias_faltam": 47.1,
+   "dias_observada": 12.9,
    "estilo": {
-    "alavancagem_mediana": 12.57,
+    "alavancagem_mediana": 12.71,
     "dias_semana": [
      7,
      23,
@@ -13208,7 +13208,7 @@
      "t1": 1797942929925
     }
    ],
-   "saldo": 5679.94,
+   "saldo": 5327.19,
    "situacao": "observando"
   },
   {
@@ -13248,7 +13248,7 @@
      "exposicao_max": 4.26,
      "exposicao_mediana": 4.26,
      "exposicao_p90": 4.26,
-     "fotos": 365,
+     "fotos": 366,
      "posicionado": 1.0
     },
     "conta_ref": 39290.01,
@@ -13519,8 +13519,8 @@
     "taxas": 1558.7
    },
    "desde": "2026-12-14",
-   "dias_faltam": 47.2,
-   "dias_observada": 12.8,
+   "dias_faltam": 47.1,
+   "dias_observada": 12.9,
    "estilo": {
     "alavancagem_mediana": 4.26,
     "dias_semana": [
@@ -14018,7 +14018,7 @@
      "exposicao_max": 16.47,
      "exposicao_mediana": 10.07,
      "exposicao_p90": 12.41,
-     "fotos": 166,
+     "fotos": 167,
      "posicionado": 1.0
     },
     "conta_ref": 1352271.97,
@@ -14690,7 +14690,7 @@
      "t1": 1797530110133
     }
    ],
-   "saldo": 231726.34,
+   "saldo": 236422.32,
    "situacao": "observando"
   },
   {
@@ -14759,11 +14759,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 20,
+     "configurada_mediana": 20.0,
      "exposicao_max": 13.68,
      "exposicao_mediana": 9.99,
-     "exposicao_p90": 11.62,
-     "fotos": 166,
+     "exposicao_p90": 11.6,
+     "fotos": 167,
      "posicionado": 1.0
     },
     "conta_ref": 266623.28,
@@ -15534,7 +15534,7 @@
      "t1": 1798151220690
     }
    ],
-   "saldo": 36805.29,
+   "saldo": 35394.27,
    "situacao": "observando"
   },
   {
@@ -15607,7 +15607,7 @@
      "exposicao_max": 11.92,
      "exposicao_mediana": 10.37,
      "exposicao_p90": 10.8,
-     "fotos": 563,
+     "fotos": 564,
      "posicionado": 0.99
     },
     "conta_ref": 7444554.55,
@@ -16389,10 +16389,10 @@
      "exposicao_max": 2.96,
      "exposicao_mediana": 1.34,
      "exposicao_p90": 1.87,
-     "fotos": 946,
+     "fotos": 947,
      "posicionado": 1.0
     },
-    "conta_ref": 144611.85,
+    "conta_ref": 144604.59,
     "dia0": "2026-09-19",
     "giro_dia": 76884.72,
     "n": 46,
@@ -16721,8 +16721,8 @@
     "n": 0
    },
    "desde": "2026-11-23",
-   "dias_faltam": 26.2,
-   "dias_observada": 33.8,
+   "dias_faltam": 26.1,
+   "dias_observada": 33.9,
    "estilo": {
     "alavancagem_mediana": 1.34,
     "dias_semana": [
@@ -17134,7 +17134,7 @@
      "t1": 1794417819928
     }
    ],
-   "saldo": 135362.25,
+   "saldo": 134439.25,
    "situacao": "observando"
   },
   {
@@ -17187,11 +17187,11 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 40,
-     "configurada_mediana": 40.0,
+     "configurada_mediana": 40,
      "exposicao_max": 14.77,
-     "exposicao_mediana": 9.9,
+     "exposicao_mediana": 9.92,
      "exposicao_p90": 11.68,
-     "fotos": 166,
+     "fotos": 167,
      "posicionado": 1.0
     },
     "conta_ref": 25558.58,
@@ -17547,7 +17547,7 @@
    "dias_faltam": 54.2,
    "dias_observada": 5.8,
    "estilo": {
-    "alavancagem_mediana": 9.9,
+    "alavancagem_mediana": 9.92,
     "dias_semana": [
      13,
      17,
@@ -17956,7 +17956,7 @@
      "t1": 1798295836236
     }
    ],
-   "saldo": 4597.72,
+   "saldo": 4421.35,
    "situacao": "observando"
   },
   {
@@ -18029,7 +18029,7 @@
      "exposicao_max": null,
      "exposicao_mediana": null,
      "exposicao_p90": null,
-     "fotos": 166,
+     "fotos": 167,
      "posicionado": null
     },
     "conta_ref": 13202.84,
@@ -18909,12 +18909,12 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 25,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 17.71,
      "exposicao_mediana": 6.92,
      "exposicao_p90": 11.07,
-     "fotos": 1486,
-     "posicionado": 0.815
+     "fotos": 1487,
+     "posicionado": 0.816
     },
     "conta_ref": 566588.08,
     "dia0": "2026-08-13",
@@ -19772,7 +19772,7 @@
      "t1": 1796299585829
     }
    ],
-   "saldo": 167419.86,
+   "saldo": 171758.41,
    "situacao": "observando"
   },
   {
@@ -19857,12 +19857,12 @@
    "copia": {
     "alavancagem": {
      "configurada_max": 20,
-     "configurada_mediana": 10,
+     "configurada_mediana": 10.0,
      "exposicao_max": 15.9,
-     "exposicao_mediana": 9.56,
+     "exposicao_mediana": 9.57,
      "exposicao_p90": 10.84,
-     "fotos": 748,
-     "posicionado": 0.761
+     "fotos": 749,
+     "posicionado": 0.762
     },
     "conta_ref": 178468.79,
     "dia0": "2026-09-01",
@@ -20288,10 +20288,10 @@
     "taxas": 54.16
    },
    "desde": "2026-11-30",
-   "dias_faltam": 33.2,
-   "dias_observada": 26.8,
+   "dias_faltam": 33.1,
+   "dias_observada": 26.9,
    "estilo": {
-    "alavancagem_mediana": 9.56,
+    "alavancagem_mediana": 9.57,
     "dias_semana": [
      69,
      61,
@@ -20700,7 +20700,7 @@
      "t1": 1796901220630
     }
    ],
-   "saldo": 109.83,
+   "saldo": 113.75,
    "situacao": "observando"
   }
  ],
@@ -30040,8 +30040,8 @@
      0.001812,
      -0.003,
      -0.002,
-     0.002122,
-     0.004495,
+     0.00212,
+     0.004491,
      null
     ],
     "0x24fb52e17e3d4fd62a119b8f53c1a3f3bfe65c2f": [
@@ -30066,7 +30066,7 @@
      0.761,
      0.002012,
      0.004069,
-     9.56
+     9.57
     ],
     "0x3cc561c1276cccf56d74cc6d65c516ef88a998d2": [
      0.0,
@@ -30098,7 +30098,7 @@
      1.0,
      0.0009,
      0.001567,
-     9.8
+     9.81
     ],
     "0x4d79eff62ddefa15636573328db6a2900cf58bd2": [
      -3.2e-05,
@@ -30106,7 +30106,7 @@
      0.915,
      0.005078,
      0.01219,
-     9.9
+     9.92
     ],
     "0x61913cc83c738726559b7b3b206345b0192353e1": [
      0.0,
@@ -30114,7 +30114,7 @@
      0.964,
      0.002514,
      0.005253,
-     12.57
+     12.71
     ],
     "0x6ec3ffb07f94b0716f376e7c8b01f01db82586db": [
      0.0,
@@ -30178,14 +30178,14 @@
      1.0,
      0.002488,
      0.006376,
-     4.61
+     4.62
     ],
     "0xccf595171e2e56655fb4d386b7424da16be69d42": [
      0.007815,
      0.991,
-     0.91,
-     0.000289,
-     0.000704,
+     0.908,
+     0.000288,
+     0.000701,
      3.0
     ],
     "0xdc519874071cca5457fdf8b3c31760ac1ca16ef7": [
@@ -30200,9 +30200,9 @@
      0.0,
      1.0,
      0.921,
-     0.050514,
-     0.090101,
-     11.2
+     0.050422,
+     0.089937,
+     11.22
     ],
     "0xecfad11e1ded4d2f0b1bbb26284d78b999baa0a8": [
      0.0,
@@ -30239,11 +30239,11 @@
    },
    "2026-12-27": {
     "0x0526345bf8e09eb32256008c2844c8949ee3bb9a": [
-     1.9e-05,
+     2.8e-05,
      -0.003,
      -0.002,
-     0.002122,
-     0.004495,
+     0.00212,
+     0.004491,
      null
     ],
     "0x24fb52e17e3d4fd62a119b8f53c1a3f3bfe65c2f": [
@@ -30268,7 +30268,7 @@
      0.761,
      0.002012,
      0.004069,
-     9.56
+     9.57
     ],
     "0x3cc561c1276cccf56d74cc6d65c516ef88a998d2": [
      0.0,
@@ -30300,7 +30300,7 @@
      1.0,
      0.0009,
      0.001567,
-     9.8
+     9.81
     ],
     "0x4d79eff62ddefa15636573328db6a2900cf58bd2": [
      0.0,
@@ -30308,7 +30308,7 @@
      0.915,
      0.005078,
      0.01219,
-     9.9
+     9.92
     ],
     "0x61913cc83c738726559b7b3b206345b0192353e1": [
      0.0,
@@ -30316,7 +30316,7 @@
      0.964,
      0.002514,
      0.005253,
-     12.57
+     12.71
     ],
     "0x6ec3ffb07f94b0716f376e7c8b01f01db82586db": [
      0.0,
@@ -30380,14 +30380,14 @@
      1.0,
      0.002488,
      0.006376,
-     4.61
+     4.62
     ],
     "0xccf595171e2e56655fb4d386b7424da16be69d42": [
-     0.0,
+     -0.019426,
      0.991,
-     0.91,
-     0.000289,
-     0.000704,
+     0.908,
+     0.000288,
+     0.000701,
      3.0
     ],
     "0xdc519874071cca5457fdf8b3c31760ac1ca16ef7": [
@@ -30402,9 +30402,9 @@
      0.0,
      1.0,
      0.921,
-     0.050514,
-     0.090101,
-     11.2
+     0.050422,
+     0.089937,
+     11.22
     ],
     "0xecfad11e1ded4d2f0b1bbb26284d78b999baa0a8": [
      0.0,
@@ -30446,8 +30446,8 @@
  ],
  "descartadas": 55,
  "fila": 0,
- "gerado": 1798365876768,
- "gerado_txt": "2026-12-27 10:04 UTC",
+ "gerado": 1798369474471,
+ "gerado_txt": "2026-12-27 11:04 UTC",
  "nomes": {
   "habilidade": "Habilidade provável",
   "observando": "Em observação",
@@ -30474,12 +30474,12 @@
  },
  "ultima_coleta": {
   "carteiras": 24,
-  "em": 1798365870012,
+  "em": 1798369467847,
   "erros": 0,
   "fila": 0,
-  "fills_novos": 0,
+  "fills_novos": 5,
   "minutos": 0.1,
-  "peso_gasto": 528
+  "peso_gasto": 530
  },
  "ultimo_filtro": {
   "cortes": {
